@@ -1,0 +1,29 @@
+Atelier 3D – 3D scény, věci a hry s malým místním modelem
+Copyright 2026 MindForgeSynaptix
+
+Licencováno pod Apache License, Version 2.0 (viz soubor LICENSE).
+
+Výjimka: soubory, které používají rozhraní Blenderu (`import bpy`), a ukázky kódu v Pythonu
+pro Blender v souborech recepty/blender-*.md a enginy/blender.md jsou pod licencí
+GPL-3.0-or-later (viz LICENSES/GPL-3.0-or-later.txt). Poznáte je podle řádku
+SPDX-License-Identifier na začátku souboru.
+
+Ve složce vendor/three je knihovna three.js 0.187.0 (Copyright 2010-2026 three.js authors) pod licencí
+MIT, viz vendor/three/LICENSE. Obsahuje i menší cizí součásti s vlastní licencí uvedenou v jejich
+souborech, například dekodér Draco a převodník Basis (Apache License 2.0). Soubory nejsou upravené,
+jen chybí ty, které modul nepoužije. Projekt si z ní kopíruje jen to, co potřebuje.
+
+Další knihovny ve složce vendor, každá s vlastní licencí vedle sebe:
+
+  Babylon.js 9.40.0 a jeho loaders     Apache-2.0   vendor/babylonjs, vendor/babylonjs-loaders
+  CesiumJS 1.148.1                     Apache-2.0   vendor/cesium, cizí součásti v LICENSE.md
+  PlayCanvas 2.25.0                    MIT          vendor/playcanvas
+  A-Frame 1.8.0                        MIT          vendor/aframe
+  React 19.3.1, React Three Fiber 9.8.2, drei 10.7.9 a jejich závislosti
+                                       MIT, ISC, BSD-3-Clause, Apache-2.0
+                                                    vendor/react, složené do jednoho souboru na
+                                                    knihovnu; texty licencí v LICENSE.txt
+
+Soubory enginů nejsou upravené. Překladač esbuild (MIT, LICENSES/esbuild-MIT.txt) a Panda3D
+(BSD-3-Clause) v repozitáři nejsou, stáhne je nastroje/knihovny.mjs. Přehled verzí je
+v docs/08-zdroje.md. Blender, Node.js a prohlížeč si instaluje uživatel.

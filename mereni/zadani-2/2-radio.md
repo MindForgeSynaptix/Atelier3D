@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: staré stolní rádio z padesátých let stojí na poličce. Má dřevěnou skříň, látku přes reproduktor, svítící stupnici a otočné knoflíky, vedle leží pár drobností. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

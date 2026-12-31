@@ -1,0 +1,1 @@
+Udělej v React Three Fiber konfigurátor stolní lampy. Tlačítka pro barvu stínidla (tři barvy), posuvník pro výšku ramene a vypínač, který lampu opravdu rozsvítí a zhasne. Lampa stojí na stole, kamerou jde otáčet myší. Hotovou stránku ulož tak, aby šla otevřít dvojklikem.

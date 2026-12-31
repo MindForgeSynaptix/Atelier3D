@@ -1,0 +1,1 @@
+Udělej v Babylon.js přechod pro chodce se semaforem. Semafor sám přepíná červenou, oranžovou a zelenou v rozumných časech, chodec má vlastní panáčky. Tlačítko na stránce přivolá zelenou pro chodce. Silnice, chodníky, zebra a jedno stojící auto. Kamerou jde otáčet myší.

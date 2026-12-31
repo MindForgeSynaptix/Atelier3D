@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: kamenná studna se stříškou na návsi, podzim, pozdní odpoledne. U studny je vědro na laně, kolem pár stromů s barevným listím a spadané listí na zemi. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

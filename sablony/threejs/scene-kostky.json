@@ -1,0 +1,2 @@
+{ "title": "Kostičkový ostrov", "light": "day",
+  "items": [ { "id": "svet", "part": "voxels", "seed": 12 }, { "id": "ptaci", "part": "boids", "at": [0, 24, 0], "params": { "count": 70 } }, { "id": "kour", "part": "smoke", "on": "svet", "at": [6, 4] } ] }

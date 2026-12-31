@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: papírové letadélko letí nad střechami města a sbírá hvězdy. Šipkami ho řídím doleva, doprava, nahoru a dolů, musí se vyhýbat komínům a drátům. Ukazuj hvězdy a životy, patnáct hvězd vyhrává, tři nárazy znamenají konec, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

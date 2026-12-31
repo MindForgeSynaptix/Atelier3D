@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: starý psací stroj na dřevěném stole. Má klávesy ve čtyřech řadách, válec se zasunutým papírem, vratnou páku a kovové tělo, vedle leží štos papírů a tužka. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

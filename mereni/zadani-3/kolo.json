@@ -1,0 +1,19 @@
+{
+ "zadani": "zadani-3",
+ "turns": 120,
+ "limit": 2400,
+ "zkouska": 2400,
+ "nastaveni": "vlastni",
+ "ulohy": {
+  "1-taboriste": { "nazev": "Tábořiště", "popis": "Kraj lesa při západu slunce: stan, hořící ohniště, dvě klády, batoh. Otáčej myší." },
+  "2-psacistroj": { "nazev": "Starý psací stroj", "popis": "Klávesy ve čtyřech řadách, válec s papírem, vratná páka, vedle papíry a tužka. Otáčej myší." },
+  "3-soukoli": { "nazev": "Hodinový strojek", "popis": "Čtyři ozubená kola do sebe zapadají, kyvadlo, tlačítka na rychlost. Klikni na kolo: počet zubů a rychlost." },
+  "4-sklenik": { "nazev": "Skleník ráno", "popis": "Pohled zevnitř: kovová konstrukce, cestička, aspoň čtyři druhy rostlin, konev. Otáčej myší." },
+  "5-hokej": { "nazev": "Stolní vzdušný hokej", "popis": "Kotouč ovládáš myší, soupeřem je počítač. Hraje se do pěti gólů, R začne nový zápas (nejdřív do hry klikni).", "hra": true },
+  "6-lampiony": { "nazev": "Lampiony v nočním parku", "popis": "Najdi pět lampionů a uteč bránou, honí tě duch. R začne znovu (nejdřív do hry klikni).", "hra": true },
+  "7-zastavka": { "nazev": "Zastávka v dešti", "popis": "Noc ve městě: přístřešek, svítící jízdní řád, lampa, mokrá silnice. Otáčej myší." },
+  "8-stanek": { "nazev": "Stánek se zmrzlinou", "popis": "Letní promenáda: markýza, kola, čtyři druhy zmrzliny, cedule, slunečník. Otáčej myší." },
+  "9-kolotoc": { "nazev": "Řetízkový kolotoč", "popis": "Večer na pouti. Tlačítkem ho rozjeď a zastav, sedačky se mají odklánět. Otáčej myší." },
+  "a-ponorka": { "nazev": "Ponorka", "popis": "Šipky pohyb, mezerník vynoření. Dvacet mincí vyhrává, R začne znovu (nejdřív do hry klikni).", "hra": true }
+ }
+}

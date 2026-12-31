@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: prosklený výtah ve čtyřpatrové šachtě s viditelnými lany a protizávažím. Tlačítka 1 až 4 pošlou kabinu do zvoleného patra, plynule se rozjede a zastaví a v patře se otevřou dveře. Ukazuj, ve kterém patře kabina je. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

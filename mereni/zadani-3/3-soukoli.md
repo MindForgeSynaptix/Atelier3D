@@ -1,0 +1,1 @@
+Udělej interaktivní 3D model do webu: hodinový strojek ze čtyř různě velkých ozubených kol, která do sebe zapadají a otáčejí se správným směrem a správnou rychlostí, k tomu kyvadlo. Tlačítka stroj zrychlí, zpomalí a zastaví. Když na kolo kliknu, ukáže se česky, kolik má zubů a jak rychle se točí. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

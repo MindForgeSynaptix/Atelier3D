@@ -1,0 +1,10 @@
+{
+ "zadani": "zadani-6",
+ "turns": 80,
+ "limit": 1800,
+ "nastaveni": "vlastni",
+ "etapy": {
+  "nanecisto": { "model": "qwen4-ista", "ulohy": ["0"], "strana": "s", "uceni": true },
+  "nastroje": { "model": "qwen4-ista", "ulohy": ["1", "2", "3", "4", "5"], "strana": "s", "uceni": true }
+ }
+}

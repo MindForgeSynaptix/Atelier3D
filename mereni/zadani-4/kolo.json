@@ -1,0 +1,71 @@
+{
+ "zadani": "zadani-4",
+ "turns": 120,
+ "limit": 2400,
+ "zkouska": 4800,
+ "nastaveni": "vlastni",
+ "etapy": {
+  "zkouska": {
+   "model": "qwen4-q4",
+   "ulohy": [
+    "0"
+   ],
+   "strana": "s"
+  },
+  "etapa1": {
+   "model": "qwen4-ista",
+   "ulohy": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  "etapa2": {
+   "model": "qwen4-q4",
+   "ulohy": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "limit": 4800
+  }
+ },
+ "ulohy": {
+  "1-zastavka": {
+   "nazev": "Zastávka v dešti – první dvojice",
+   "popis": "Noc ve městě: přístřešek, svítící jízdní řád, lampa, mokrá silnice. Otáčej myší."
+  },
+  "2-stanek": {
+   "nazev": "Stánek se zmrzlinou – první dvojice",
+   "popis": "Letní promenáda: markýza, kola, čtyři druhy zmrzliny, cedule, slunečník. Otáčej myší."
+  },
+  "3-kolotoc": {
+   "nazev": "Řetízkový kolotoč – první dvojice",
+   "popis": "Večer na pouti. Tlačítkem ho rozjeď a zastav, sedačky se mají odklánět. Otáčej myší."
+  },
+  "4-ponorka": {
+   "nazev": "Ponorka – první dvojice",
+   "popis": "Šipky pohyb, mezerník vynoření. Dvacet mincí vyhrává, R začne znovu (nejdřív do hry klikni).",
+   "hra": true
+  },
+  "5-zastavka": {
+   "nazev": "Zastávka v dešti – druhá dvojice",
+   "popis": "Noc ve městě: přístřešek, svítící jízdní řád, lampa, mokrá silnice. Otáčej myší."
+  },
+  "6-stanek": {
+   "nazev": "Stánek se zmrzlinou – druhá dvojice",
+   "popis": "Letní promenáda: markýza, kola, čtyři druhy zmrzliny, cedule, slunečník. Otáčej myší."
+  },
+  "7-kolotoc": {
+   "nazev": "Řetízkový kolotoč – druhá dvojice",
+   "popis": "Večer na pouti. Tlačítkem ho rozjeď a zastav, sedačky se mají odklánět. Otáčej myší."
+  },
+  "8-ponorka": {
+   "nazev": "Ponorka – druhá dvojice",
+   "popis": "Šipky pohyb, mezerník vynoření. Dvacet mincí vyhrává, R začne znovu (nejdřív do hry klikni).",
+   "hra": true
+  }
+ }
+}

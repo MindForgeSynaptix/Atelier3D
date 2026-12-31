@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: útulný kuchyňský kout ráno. Oknem svítí slunce, na lince je dřez a sporák, na stole snídaně s hrnkem kávy, talířem a chlebem, u stolu dvě židle. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

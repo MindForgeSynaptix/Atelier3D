@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: skleník v botanické zahradě ráno, pohled zevnitř. Kovová konstrukce se skly, cestička uprostřed, po stranách záhony s nejméně čtyřmi poznatelnými druhy rostlin, na zemi konev a květináče, dovnitř svítí slunce. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

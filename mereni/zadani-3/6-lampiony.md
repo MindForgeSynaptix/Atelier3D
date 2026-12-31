@@ -1,0 +1,1 @@
+Udělej 3D hru do webu: v nočním parku ovládám postavu a hledám pět lampionů. Hlídá tu duch, který mě honí, když mě uvidí. Za každý rozsvícený lampion se park trochu projasní, po pátém se otevře brána a útěkem ven vyhraju. Když mě duch chytí třikrát, prohrál jsem. Ukazuj počet lampionů a životů, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

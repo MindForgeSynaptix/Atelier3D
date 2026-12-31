@@ -1,0 +1,1 @@
+Vymodeluj starou dřevěnou káru se dvěma velkými koly s loukotěmi, ložnou plochou z prken a dvěma držadly jako model do hry. Výsledek ulož jako kara.glb v pracovní složce. Rozměry zhruba 1,8 × 0,9 × 0,9 metru, nejvýš 10 000 trojúhelníků.

@@ -1,0 +1,25 @@
+node_modules/
+__pycache__/
+*.zip
+dist/
+
+# verze a snímky projektů, zkušební výstupy
+.atelier/
+.nahled/
+nahledy/
+out/
+/data/
+
+# cizí přepisy videí, nevydávat
+/Tutoriály/
+
+# místní nastavení
+.env
+CLAUDE.local.md
+.claude/settings.local.json
+
+# vlastní prostředí Pythonu pro Panda3D, 200 MB
+/vendor/panda3d/
+
+# překladač pro React, 12 MB program; stáhne ho node nastroje/knihovny.mjs esbuild --ano
+/vendor/esbuild/

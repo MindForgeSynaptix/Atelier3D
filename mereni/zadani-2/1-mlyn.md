@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: starý dřevěný větrný mlýn na kopci, jaro, brzy ráno. Lopatky se pomalu točí, ke mlýnu vede cesta, kolem kvete louka. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

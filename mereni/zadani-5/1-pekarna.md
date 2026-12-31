@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: malá pekárna na rohu ulice těsně před východem slunce. Za prosklenou výlohou svítí teplé světlo a na policích leží chleby, rohlíky a koláče. Nad vchodem je cedule s nápisem PEKÁRNA, před ním lavička, kolo opřené o zeď a dlážděný chodník. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

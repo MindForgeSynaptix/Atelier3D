@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hra</title>
+<style>
+  body { margin: 0; overflow: hidden; font: 600 18px system-ui; color: #fff; user-select: none; }
+  #hud { position: fixed; top: 16px; left: 18px; padding: 10px 16px; background: #0f141cc0; border-radius: 10px; line-height: 1.5; white-space: pre-line; }
+  #napoveda { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); padding: 6px 14px; background: #0f141c90; border-radius: 8px; font-weight: 400; font-size: 15px; }
+  #hud:empty, #napoveda:empty { display: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="hud"></div><div id="napoveda"></div>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { surface } from './src/surfaces.js';
+import { createGame } from './systems/game.js'; // hotové herní systémy, viz list_parts
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#8fa9bd'); scene.fog = new THREE.Fog('#8fa9bd', 25, 70);
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.22;
+const sun = new THREE.DirectionalLight('#fff0d8', 2.6); sun.position.set(6, 12, 5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 40 }); sun.shadow.normalBias = 0.02; scene.add(sun, sun.target); const sunFrom = sun.position.clone();
+
+// HRA SE HRAJE SMĚREM K −z: vpravo je +x, dál od hráče je −z. Kameru měň jen přes view, camera.lookAt nevolej.
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 200);
+const view = { from: new THREE.Vector3(0, 2.4, 5), look: new THREE.Vector3(0, 0.6, -5), smooth: 6 }, looking = view.look.clone();
+
+// Myš: aim je bod na zemi pod kurzorem, takže míření nemůže být zrcadlově. Klik zavolá onClick(aim).
+const pointer = new THREE.Vector2(), aim = new THREE.Vector3(0, 0, -5), ray = new THREE.Raycaster(), ground = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), keys = new Set();
+const track = (e) => { pointer.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); camera.updateMatrixWorld(); ray.setFromCamera(pointer, camera); ray.ray.intersectPlane(ground, aim); };
+let onClick = () => {}, restart = () => game.restart(); // vlastní restart přepiš, nebo přidej game.on('restart', …)
+addEventListener('pointermove', track); addEventListener('pointerdown', (e) => { track(e); onClick(aim); });
+addEventListener('keydown', (e) => { keys.add(e.code); if (e.code === 'KeyR' && !e.repeat && !(game.weapons && game.state === 'play')) restart(); }); addEventListener('keyup', (e) => keys.delete(e.code)); addEventListener('blur', () => keys.clear());
+const hud = (text) => { document.getElementById('hud').textContent = text; }, help = (text) => { document.getElementById('napoveda').textContent = text; };
+
+const STEP = 1 / 120, steps = [], updates = []; // steps: fyzika (dt) v pevném kroku; updates: vzhled (t, dt) v každém snímku
+const add = (geometry, material, name, parent = scene) => { const o = new THREE.Mesh(geometry, material); o.castShadow = o.receiveShadow = true; o.name = name; parent.add(o); return o; };
+const game = createGame({ THREE, scene, camera, renderer, view, aim, keys, steps, updates, add, surface, sun, sunFrom }); // game.setup({ player: {}, hud: {} }), game.on('kill', …), game.win('…')
+
+{ // tvoje hra: uvnitř závorek se jména nesrazí s těmi nahoře
+// … hra …
+}
+
+restart(); camera.position.copy(view.from); camera.lookAt(looking);
+const timer = new THREE.Timer(); timer.connect(document); let rest = 0;
+renderer.setAnimationLoop((now) => {
+  timer.update(now); const dt = Math.max(0, Math.min(timer.getDelta(), 0.1)), t = Math.max(0, timer.getElapsed()), /* první snímek může přijít s časem před startem */ k = 1 - Math.exp(-view.smooth * dt);
+  for (rest += game.tick(dt); rest >= STEP; rest -= STEP) for (const f of steps) f(STEP);
+  for (const f of updates) f(t, game.paused ? 0 : dt);
+  const eye = game.player?.actor.object.position; if (eye) { sun.position.copy(eye).add(sunFrom); sun.target.position.copy(eye); sun.target.updateMatrixWorld(); } // stíny jdou s hráčem
+  if (!view.off) { camera.position.lerp(view.from, k); looking.lerp(view.look, k); camera.lookAt(looking); }
+  renderer.render(scene, camera);
+});
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+window.__atelier = { ready: true, engine: 'three', kind: 'game', THREE, scene, camera, renderer, aim, view, game }; // pro kontrolu
+</script>
+</body>
+</html>

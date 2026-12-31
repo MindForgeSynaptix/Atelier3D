@@ -1,0 +1,30 @@
+name: Chyba
+description: Něco nefunguje
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Stránka je veřejná. Cesty se jménem uživatele před vložením smažte.
+  - type: textarea
+    id: what
+    attributes:
+      label: Co se stalo
+      description: Zadání, nástroj a celá odpověď i s kódem chyby, třeba `BROWSER_NOT_FOUND`.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Zpráva z kontroly
+      description: Obsah souboru `.atelier\<číslo>\report.json` ve složce projektu, když vznikl.
+      render: json
+  - type: input
+    id: env
+    attributes:
+      label: Model, program, verze Node.js a prohlížeč
+      placeholder: Qwen v Golemovi, Node 24.22, Chrome 159
+  - type: input
+    id: version
+    attributes:
+      label: Verze Atelieru 3D
+      placeholder: 0.1.0

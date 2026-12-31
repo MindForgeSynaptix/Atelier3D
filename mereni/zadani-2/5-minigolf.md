@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: minigolf. Myší zamířím, délkou tažení určím sílu a po puštění míček odpálím. Dráha má mantinely, jednu překážku a jamku. Ukazuj počet úderů, trefa do jamky ukončí kolo, klávesa R začne nové. Vstupní soubor je index.html v pracovní složce.

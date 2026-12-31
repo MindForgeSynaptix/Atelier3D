@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: autobusová zastávka ve městě v noci za deště. Prosklený přístřešek s lavičkou a svítícím jízdním řádem, označník, pouliční lampa, mokrá silnice s odlesky a kaluže. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

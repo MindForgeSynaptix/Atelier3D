@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: dřevěné molo na jezeře za soumraku, u mola je uvázaná veslice, na kůlu svítí lucerna, v dálce je les. Hladina se jemně vlní. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

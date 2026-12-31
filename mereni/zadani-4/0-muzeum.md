@@ -1,0 +1,1 @@
+Udělej 3D hru do webu: v nočním muzeu ovládám postavu a sbírám čtyři ukradené obrazy. Chodí tu hlídač, který mě začne honit, když mě uvidí. Po sebrání všech čtyř se u východu otevře mříž a útěkem ven vyhraju. Když mě hlídač chytí, přijdu o život, po třetím prohraju. Ukazuj počet obrazů a životů, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

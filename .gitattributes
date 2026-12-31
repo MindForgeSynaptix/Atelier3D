@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.glb binary
+*.wasm binary
+/vendor/** -text linguist-vendored
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><title>CesiumJS: zeměkoule bez účtu</title>
+<style>html,body,#globus{margin:0;height:100%;overflow:hidden}</style>
+<script>window.CESIUM_BASE_URL = 'https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/';</script>
+<script src="https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Cesium.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/widgets.css">
+</head><body><div id="globus"></div>
+<script type="module">
+// Bez Cesium ion: vlastní podklad Natural Earth II je součást knihovny, terén je hladký elipsoid. Nepotřebuje klíč ani účet.
+Cesium.Ion.defaultAccessToken = undefined;
+const viewer = new Cesium.Viewer('globus', {
+  baseLayer: Cesium.ImageryLayer.fromProviderAsync(Cesium.TileMapServiceImageryProvider.fromUrl(Cesium.buildModuleUrl('Assets/Textures/NaturalEarthII'))),
+  baseLayerPicker: false, geocoder: false, animation: false, timeline: false, homeButton: false, sceneModePicker: false, navigationHelpButton: false, infoBox: false, selectionIndicator: false,
+});
+const { scene, camera } = viewer;
+scene.globe.enableLighting = false;
+viewer.clock.currentTime = Cesium.JulianDate.fromIso8601('2026-06-21T10:30:00Z'); viewer.clock.shouldAnimate = false; // modely svítí skutečné slunce: v noci by byly černé
+const lon = 14.4208, lat = 50.088; // POZOR: vždy nejdřív délka, pak šířka
+const place = Cesium.Cartesian3.fromDegrees(lon, lat, 0);
+
+viewer.entities.add({ position: Cesium.Cartesian3.fromDegrees(lon, lat, 90000), label: { text: 'Praha', font: '22px system-ui', style: Cesium.LabelStyle.FILL_AND_OUTLINE, outlineWidth: 4, outlineColor: Cesium.Color.BLACK } });
+viewer.entities.add({ position: Cesium.Cartesian3.fromDegrees(lon, lat, 30000), cylinder: { length: 60000, topRadius: 9000, bottomRadius: 9000, material: Cesium.Color.fromCssColorString('#d8452e') } });
+const model = await Cesium.Model.fromGltfAsync({ url: '../modely/sud.glb', modelMatrix: Cesium.Transforms.eastNorthUpToFixedFrame(Cesium.Cartesian3.fromDegrees(lon + 0.6, lat, 0)), scale: 90000 }); // jen aby byl vidět z výšky
+scene.primitives.add(model);
+// … objekty …
+camera.setView({ destination: Cesium.Cartesian3.fromDegrees(lon + 0.3, lat - 4.2, 330000), orientation: { heading: 0, pitch: Cesium.Math.toRadians(-36), roll: 0 } });
+
+const ready = scene.postRender.addEventListener(() => {
+  if (!scene.globe.tilesLoaded || !model.ready) return;
+  ready(); // odhlásí se
+  window.__atelier = { ready: true, engine: 'cesium ' + Cesium.VERSION, viewer, stats: () => ({ size: ['zeměkoule'] }),
+    setView: (n) => { camera.lookAt(Cesium.Cartesian3.fromDegrees(lon, lat), new Cesium.HeadingPitchRange({ zleva: 0.8, zprava: -0.8 }[n] ?? 0, n === 'shora' ? -Math.PI / 2 : -0.6, n === 'shora' ? 600000 : 300000)); camera.lookAtTransform(Cesium.Matrix4.IDENTITY); } };
+});
+</script></body></html>

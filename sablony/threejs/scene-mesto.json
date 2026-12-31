@@ -1,0 +1,2 @@
+{ "title": "Noční město v dešti", "light": "night", "bloom": { "strength": 0.45, "radius": 0.5, "threshold": 1 }, "camera": { "from": [95, 42, 120], "look": [0, 16, 0], "fov": 42 },
+  "items": [ { "id": "mesto", "part": "city", "seed": 4, "params": { "lights": 1.6 } }, { "id": "dest", "part": "particles", "params": { "kind": "rain", "count": 14000, "radius": 130, "height": 80, "opacity": 0.35 } }, { "id": "para", "part": "smoke", "at": [30, 0, 30], "params": { "size": 9, "height": 26, "width": 3, "opacity": 0.2 } } ] }

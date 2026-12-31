@@ -1,0 +1,313 @@
+{
+ "about": "Kde je v modulu který herní prvek. Klíč = systém (jméno souboru v systems/), karta: id, později: co přibude, ne: důvod.",
+ "areas": [
+  {
+   "area": "Ovládání",
+   "items": {
+    "player": "Player Controller, Character Controller, Sprint System, Walk / Run System, Crouch System, Jump System, Double Jump, Dash / Dodge, Slide, Swimming Controller, Flying Controller, Prone System",
+    "camera": "First-Person Controller (FPS), Third-Person Controller (TPS), Camera Controller, Camera Sensitivity",
+    "input": "Input Manager, Keyboard Input, Mouse Input, Gamepad Input, Touch Controls, Input Mapping, Key Binding / Rebinding, Mouse Sensitivity, Cursor Management, Input Buffering, Input Smoothing",
+    "weapons": "Aim Controller, ADS (Aim Down Sights)",
+    "objects": "Climbing Controller, Interaction Controller",
+    "vehicle": "Vehicle Controller"
+   }
+  },
+  {
+   "area": "Postavy",
+   "items": {
+    "player": "Player Character, Main Character, Character Stamina, Character Respawn, Character States",
+    "progress": "Character Energy, Character Classes, Character Mana, Character Level, Character Experience (XP), Character Progression",
+    "enemies": "NPC (Non-Player Character), Enemy Characters, Boss Characters, Companion Characters, Friendly Units, Hostile Units, Character Behavior, Character Spawn System, Character Archetypes",
+    "story": "Neutral Characters",
+    "figure": "Character Model, Character Mesh, Character Skeleton, Character Rig, Character Root, Character Hierarchy, Character Customization, Character Skins",
+    "combat": "Character Health, Character Stats, Character Attributes, Character Death",
+    "items": "Character Equipment, Character Inventory"
+   }
+  },
+  {
+   "area": "Animace",
+   "items": {
+    "figure": "Rigging, Forward Kinematics (FK), Animation Controller, Animation State Machine, Animation Blending, Animation Transitions, Animation Layers, Procedural Animation, Hand Animation, Weapon Animation, Idle Animation, Walking Animation, Running Animation, Sprint Animation, Jump Animation, Falling Animation, Landing Animation, Climbing Animation, Swimming Animation, Attack Animation, Hit Reaction, Death Animation, Interaction Animation, Physics-Based Animation, Ragdoll Physics",
+    "weapons": "Reload Animation",
+    "objects": "Object Animation",
+    "camera": "Cinematic Animation",
+    "karta: animace-a-pohyb": "Skeletal Animation, Root Motion, Environmental Animation, Cloth Animation, Animation Blend Trees, Animation Retargeting",
+    "karta: ohyb-kostmi": "Bone Animation, Skinning, Inverse Kinematics (IK)",
+    "karta: rostliny-a-vitr": "Hair Animation",
+    "ne: potřebuje snímání herce, použij hotový soubor GLB": "Motion Capture, Facial Animation, Finger Animation, Eye Tracking, Lip Sync"
+   }
+  },
+  {
+   "area": "Fyzika a kolize",
+   "items": {
+    "world": "Physics Engine, Collision Detection, Collision Resolution, Collision Meshes, Bounding Boxes (AABB), Bounding Spheres, Box Colliders, Sphere Colliders, Raycasting, Line Tracing, Rigid Body Physics, Static Bodies, Dynamic Bodies, Kinematic Bodies, Gravity System, Mass, Friction, Restitution, Linear Velocity, Forces, Impulses, Water Physics, Buoyancy",
+    "combat": "Projectile Physics",
+    "effects": "Destruction Physics",
+    "karta: fyzika-a-hry": "Mesh Colliders, Convex Colliders",
+    "vehicle": "Vehicle Physics, Wheel Physics, Suspension",
+    "ne: v prohlížeči na běžné kartě moc pomalé": "Fluid Simulation",
+    "karta: spoje-a-lana": "Collision Layers, Collision Masks, Collision Groups, Capsule Colliders, Shape Casting, Density, Air Resistance, Drag, Angular Velocity",
+    "ropes": "Joints, Constraints, Spring Physics, Rope Physics, Soft Body Physics, Cloth Physics",
+    "figure": "Ragdoll Physics"
+   }
+  },
+  {
+   "area": "Geometrie",
+   "items": {
+    "karta: geometrie-a-mesh": "3D Models, Static Meshes, Procedural Meshes, Vertices, Edges, Faces, Normals, Tangents, Mesh Deformation, Polygon Count",
+    "karta: styl-a-barvy": "Low Poly Models",
+    "karta: sculpting": "High Poly Models",
+    "karta: nacitani-modelu": "Skeletal Meshes, Mesh Optimization",
+    "karta: optimalizace": "LOD (Level of Detail)",
+    "karta: uv-a-peceni": "UV Mapping, UV Unwrapping"
+   }
+  },
+  {
+   "area": "Materiály a textury",
+   "items": {
+    "karta: materialy": "Materials, PBR Materials, Standard Materials, Physical Materials, Surface Properties, Material Instances, Material Variations, Subsurface Scattering, Transparency, Refraction, Reflection, Emissive Materials, Metallic, Roughness, Specular, Opacity Maps",
+    "karta: efekty-a-shadery": "Shaders, Shader Graph, Tessellation",
+    "karta: textury-a-detaily": "Texture Mapping, Albedo / Base Color, Normal Maps, Roughness Maps, Metallic Maps, Height Maps, Displacement Maps, Emission Maps, Specular Maps, Detail Maps, Texture Compression, Procedural Textures, Displacement Mapping, Parallax Mapping, Texture Atlases",
+    "karta: uv-a-peceni": "Ambient Occlusion, Ambient Occlusion Maps",
+    "effects": "Decals",
+    "ne: malým hrám v prohlížeči nepomůže": "Texture Streaming"
+   }
+  },
+  {
+   "area": "Osvětlení a stíny",
+   "items": {
+    "karta: osvetleni": "Directional Light, Point Light, Spot Light, Area Light, Ambient Light, Hemisphere Light, Emissive Lighting, Dynamic Lighting, Static Lighting, Environment Lighting, HDR Lighting, Light Attenuation, Shadow Mapping, Soft Shadows, Hard Shadows, Real-Time Shadows, Shadow Bias, Shadow Resolution",
+    "karta: uv-a-peceni": "Baked Lighting, Baked Shadows, Ambient Occlusion, Global Illumination (GI)",
+    "karta: efekty-a-shadery": "Volumetric Lighting, Light Shafts, God Rays, Light Scattering",
+    "ne: potřebuje výkonný herní engine": "Ray-Traced Shadows",
+    "karta: efekty-obrazu": "Cascaded Shadow Maps, Contact Shadows, Reflection Probes, Light Probes, Screen Space Ambient Occlusion (SSAO)"
+   }
+  },
+  {
+   "area": "Kamera",
+   "items": {
+    "camera": "First-Person Camera, Third-Person Camera, Cinematic Camera, Fixed Camera, Follow Camera, Orbit Camera, Camera Collision, Camera Constraints, Camera Smoothing, Camera Interpolation, Camera Shake, Camera Recoil, Camera Bobbing, Camera Zoom, Field of View (FOV), Camera Occlusion, Camera Switching, Camera Transitions, Cinematic Camera Rails, Screen Shake, Free Camera, Spectator Camera",
+    "karta: efekty-obrazu": "Depth of Field (DoF), Motion Blur, Lens Effects"
+   }
+  },
+  {
+   "area": "Svět a prostředí",
+   "items": {
+    "world": "World Boundaries, Navigation Areas, Lakes",
+    "objects": "Interactive Environment, Destructible Environment, Checkpoints, Props",
+    "enemies": "Spawn Points",
+    "karta: proceduralni-svet": "World Generation, Terrain Generation, Procedural Generation, World Streaming, World Partitioning, Caves, Terrain Sculpting",
+    "karta: navrh-hry": "Level Design, Map Design, Safe Zones",
+    "story": "Hidden Areas, Secret Locations, Environmental Storytelling",
+    "karta: ostrov-a-krajina": "Landscape, Mountains, Valleys, Oceans, Rocks, Environmental Assets",
+    "karta: rostliny-a-vitr": "Vegetation, Trees, Grass, Environmental Animation",
+    "karta: stavby-a-spoje": "Buildings, Architecture, Exterior Design",
+    "karta: interier": "Interior Design",
+    "karta: doprava-po-cestach": "Roads",
+    "things": "Bridges, Rivers, Waterfalls"
+   }
+  },
+  {
+   "area": "Umělá inteligence",
+   "items": {
+    "enemies": "AI Controller, AI Perception, AI Senses, Vision System, Hearing System, Detection System, Awareness System, State Machines, Finite State Machines (FSM), Steering Behaviors, Obstacle Avoidance, Squad AI, Enemy Patrol System, Enemy Combat AI, Enemy Search System, Enemy Alert System, Enemy Flee System, Companion AI, Boss AI, Dynamic Difficulty",
+    "world": "Navigation Mesh (NavMesh), Pathfinding, A* Algorithm",
+    "karta: nepratele-a-chovani": "Dijkstra Algorithm, Hierarchical State Machines, Utility AI, Crowd Simulation, Behavior Trees, Procedural Decision Making",
+    "ne: hra běží bez modelu, rozhovory jsou napsané předem": "NPC Dialogue AI",
+    "ne: do malé hry zbytečné, stavy stačí": "Goal-Oriented Action Planning (GOAP), Reinforcement Learning"
+   }
+  },
+  {
+   "area": "Herní mechaniky",
+   "items": {
+    "karta: navrh-hry": "Game Rules, Core Gameplay Loop, Puzzle System",
+    "player": "Movement Mechanics, Stamina System, Respawn System",
+    "combat": "Combat System, Melee Combat, Ranged Combat, Hit Detection, Damage System, Health System, Armor System, Shield System, Healing System",
+    "weapons": "Weapon System, Shooting Mechanics, Aiming System, Object Throwing, Magic System",
+    "enemies": "Stealth System, Detection Mechanics",
+    "objects": "Interaction System, Checkpoint System, Fast Travel, Object Manipulation",
+    "items": "Object Pickup, Inventory System, Equipment System, Crafting System, Resource Management, Loot System, Trading System, Economy System",
+    "save": "Save / Load System",
+    "karta: mesto-a-simulace": "Building System",
+    "story": "Quest System, Mission System, Dialogue System",
+    "progress": "Skill System, Ability System, Progression System, Achievement System, Reward System"
+   }
+  },
+  {
+   "area": "Zbraně a boj",
+   "items": {
+    "weapons": "Weapon Manager, Weapon Inventory, Weapon Switching, Weapon Classes, Weapon Upgrades, Weapon Recoil, Weapon Spread, Weapon Accuracy, Weapon Reload, Weapon Fire Modes, Muzzle Flash, Shell Ejection, Grenade System, Melee Weapons, Weapon Attachments",
+    "combat": "Projectile System, Hitscan System, Bullet Physics, Bullet Impact, Bullet Penetration, Explosion System, Hitboxes, Hurtboxes, Damage Multipliers, Critical Hits, Headshots, Armor Penetration, Stagger System, Knockback, Death System",
+    "effects": "Bullet Trails",
+    "ne: modul drží mírný styl bez krve": "Gore / Dismemberment"
+   }
+  },
+  {
+   "area": "Rozhraní",
+   "items": {
+    "hud": "Main Menu, Pause Menu, Settings Menu, HUD (Heads-Up Display), Health Bar, Stamina Bar, Mana Bar, Shield Bar, Ammo Counter, Crosshair, Hit Marker, Damage Indicator, Compass, Minimap, Inventory UI, Equipment UI, Mission Objectives, Interaction Prompts, Notifications, Popups, Context Menus, Confirmation Dialogs, Progress Bar, Settings Sliders, Key Binding UI, Accessibility UI, Subtitles, Pause Overlay, Game Over Screen, Victory Screen, Tooltips, Credits Screen, World Map",
+    "story": "Quest Log, Dialogue UI",
+    "progress": "Skill Tree UI, Scoreboard",
+    "karta: ladeni-a-vykon": "Loading Screen"
+   }
+  },
+  {
+   "area": "Zvuk",
+   "items": {
+    "sound": "Audio Manager, Sound Effects (SFX), Background Music, Ambient Sounds, Environmental Audio, Character Sounds, Footsteps, Weapon Sounds, Explosion Sounds, Impact Sounds, UI Sounds, Spatial Audio, 3D Audio, Positional Audio, Stereo Audio, Audio Attenuation, Audio Filters, Dynamic Music, Adaptive Audio, Audio Mixing, Audio Bus, Volume Controls, Reverb, Echo",
+    "karta: zvuk": "Occlusion, Audio Streaming, Surround Sound",
+    "ne: hlas musí dodat uživatel jako soubor": "Voice Acting, Dialogue Audio, Voice Over, Lip Sync Integration"
+   }
+  },
+  {
+   "area": "Efekty",
+   "items": {
+    "effects": "Particle System, Particle Emitters, Smoke, Fire, Sparks, Dust, Debris, Explosions, Water Splashes, Magic Effects, Energy Effects, Muzzle Flash, Bullet Impact Effects, Shockwaves, Trails, Decals, Hit Effects, Death Effects, Dissolve Effects",
+    "hud": "Screen Effects",
+    "karta: pocasi-a-portal": "Rain Effects, Snow Effects, Fog Effects",
+    "karta: efekty-a-shadery": "Chromatic Aberration, Bloom, Color Grading, Screen Space Effects, Particle Collisions",
+    "weather": "Lightning Effects",
+    "ne: modul drží mírný styl bez krve": "Blood Effects",
+    "karta: efekty-obrazu": "Distortion, Heat Haze, Lens Flare",
+    "weapons": "Weapon Trails"
+   }
+  },
+  {
+   "area": "Počasí a čas",
+   "items": {
+    "karta: pocasi-a-portal": "Rain, Snow, Fog, Mist",
+    "karta: rostliny-a-vitr": "Wind, Wind-Driven Vegetation",
+    "karta: efekty-a-shadery": "Skybox, Sky Dome, Water Simulation",
+    "weather": "Day / Night Cycle, Time System, Sun Position, Moon Position, Dynamic Sky, Clouds, Storms, Lightning, Thunder, Sandstorms, Weather Transitions, Weather Effects on Gameplay, Wet Surface System, Snow Accumulation, Puddles",
+    "ne: v prohlížeči na běžné kartě moc pomalé": "Volumetric Clouds"
+   }
+  },
+  {
+   "area": "Logika a stavba hry",
+   "items": {
+    "game": "Game Manager, Game State Manager, Component System, Entity Manager, Event System, Event Bus, Message System, Gameplay Framework, Game Loop, Update Loop, Fixed Update, Delta Time, Time Manager, State Management, Configuration System, Modular Architecture, Dependency Management",
+    "effects": "Object Pooling",
+    "world": "Trigger System",
+    "objects": "Interaction Framework",
+    "save": "Data Serialization",
+    "karta: prechod-scen": "Scene Manager, Level Manager",
+    "karta: nacitani-modelu": "Resource Manager, Asset Manager",
+    "ne: do malé hry zbytečné, události a systémy stačí": "Entity Component System (ECS), Scripting System",
+    "karta: ladeni-a-vykon": "Plugin System, Layer System, Tag System",
+    "debug": "Debug Tools, Logging System"
+   }
+  },
+  {
+   "area": "Příběh",
+   "items": {
+    "story": "Story, Main Plot, Side Stories, Lore, World Building, Characters Backstories, Environmental Storytelling, Dialogue Trees, Dialogue Choices, Branching Narratives, Quest Chains, Main Quests, Side Quests, Mission Briefings, Journals, Codex, Narrative Events, Story Flags, Multiple Endings",
+    "camera": "Cutscenes, Cinematics",
+    "items": "Collectibles, Item Descriptions"
+   }
+  },
+  {
+   "area": "Hra více hráčů",
+   "items": {
+    "ne: vyžaduje server na internetu a účty hráčů": "Networking System, Client-Server Architecture, Dedicated Servers, Peer-to-Peer, Network Manager, Network Replication, State Synchronization, Client Prediction, Server Reconciliation, Interpolation, Lag Compensation, Hit Validation, Matchmaking, Lobby System, Party System, Team System, Chat System, Voice Chat, Player Authentication, Anti-Cheat, Server Browser, Leaderboards, Cross-Play, Cross-Platform Progression, Connection Management, Reconnection System"
+   }
+  },
+  {
+   "area": "Ekonomika a postup",
+   "items": {
+    "items": "Currency, Shops, Trading, Item Rarity, Loot Tables, Drop Rates, Crafting Resources",
+    "weapons": "Upgrades, Weapon Progression",
+    "progress": "Experience Points, Leveling, Skill Points, Skill Trees, Unlockable Content, Achievements, Challenges, Daily Missions, Rewards, Character Progression, Statistics",
+    "ne: placený obsah a žebříčky potřebují server": "Battle Pass, Leaderboards"
+   }
+  },
+  {
+   "area": "Ukládání dat",
+   "items": {
+    "save": "Save System, Load System, Auto Save, Manual Save, Save Slots, Checkpoint Saves, Inventory Serialization, Data Validation, Backup System, Save Versioning, Data Migration, Progress Tracking, World State Serialization",
+    "hud": "Game Settings, User Preferences",
+    "ne: vyžaduje server na internetu": "Cloud Saves, Player Profiles, Database Integration"
+   }
+  },
+  {
+   "area": "Výkon",
+   "items": {
+    "karta: optimalizace": "Frustum Culling, LOD System, Mesh Instancing, GPU Instancing, Batching, Draw Call Optimization, Memory Management, Garbage Collection, Shader Optimization, Frame Time Analysis, Frame Rate Management, Dynamic Resolution, Resolution Scaling, Multithreading, Parallel Processing",
+    "effects": "Object Pooling",
+    "karta: nacitani-modelu": "Async Loading, Compression, Asset Streaming",
+    "karta: proceduralni-svet": "Level Streaming",
+    "ne: malým hrám v prohlížeči nepomůže": "HLOD, Texture Streaming, Network Optimization",
+    "karta: ladeni-a-vykon": "Occlusion Culling, Backface Culling, Adaptive Quality, CPU Profiling, GPU Profiling"
+   }
+  },
+  {
+   "area": "Přístupnost",
+   "items": {
+    "input": "Remappable Controls, Hold / Toggle Controls, One-Handed Controls",
+    "hud": "Subtitle Options, Subtitle Size, Color Contrast, UI Scaling, Text Scaling, Audio Subtitles, Reduced Motion, Camera Shake Toggle, Visual Indicators, Accessibility Presets",
+    "enemies": "Difficulty Settings",
+    "karta: rozhrani-a-ukladani": "Screen Reader Support, Colorblind Modes",
+    "camera": "Aim Assist"
+   }
+  },
+  {
+   "area": "Zkoušení",
+   "items": {
+    "karta: caste-chyby": "Error Logging, Regression Testing, Performance Testing, Functional Testing, FPS Counter",
+    "karta: navrh-hry": "Gameplay Testing, Playtesting",
+    "ne: patří k vydání velké hry, ne do stavebnice": "Compatibility Testing, Network Debugging, Crash Reporting, Bug Tracking, Telemetry",
+    "debug": "Collision Debugging, Physics Debugging, Animation Debugging, AI Debugging, Debug Console, Debug Overlay, Frame Time Graph, Hitbox Visualization, NavMesh Visualization, Physics Visualization, Memory Leak Detection, Stress Testing",
+    "karta: ladeni-a-vykon": "Automated Testing, Integration Testing, Unit Testing"
+   }
+  },
+  {
+   "area": "Platforma a vydání",
+   "items": {
+    "input": "Controller Compatibility, Platform Detection",
+    "karta: threejs": "WebGL, Browser Compatibility, Desktop Compatibility",
+    "karta: efekty-a-shadery": "WebGPU",
+    "karta: zvuk": "Web Audio API",
+    "karta: rozhrani-a-ukladani": "Mobile Compatibility, Fullscreen Mode, Window Management",
+    "karta: optimalizace": "Web Workers",
+    "ne: řeší obchod, kde hru vydáš": "Game Updates, Patch System, Installation System, Launcher, Platform SDK Integration",
+    "karta: ladeni-a-vykon": "Resolution Support, Asset Bundling, Build Pipeline, Progressive Web App, Version Management"
+   }
+  },
+  {
+   "area": "Pokročilá grafika",
+   "items": {
+    "karta: materialy": "Physically Based Rendering (PBR)",
+    "karta: threejs": "Forward Rendering, MSAA",
+    "karta: efekty-a-shadery": "SMAA, GPU Particles",
+    "karta: geometrie-a-mesh": "Procedural Geometry",
+    "karta: sculpting": "Dynamic Mesh Decimation",
+    "karta: animace-a-pohyb": "Procedural Animation",
+    "karta: uv-a-peceni": "Global Illumination",
+    "effects": "Destruction Simulation",
+    "ne: potřebuje výkonný herní engine": "Deferred Rendering, Forward+, Clustered Rendering, Ray Tracing, Path Tracing, Temporal Anti-Aliasing (TAA), Temporal Upscaling, FSR, DLSS, Distance Field Shadows, Virtual Texturing",
+    "ne: v prohlížeči na běžné kartě moc pomalé": "Real-Time Fluid Simulation",
+    "karta: efekty-obrazu": "Compute Shaders, Screen Space Reflections (SSR), FXAA, Volumetric Rendering, Signed Distance Fields"
+   }
+  },
+  {
+   "area": "Často zapomínané",
+   "items": {
+    "combat": "Hit Feedback",
+    "effects": "Interaction Feedback, Decal Manager, Destruction Manager",
+    "karta: herni-pocit": "Game Feel",
+    "camera": "Camera Director",
+    "enemies": "Spawn Director, Difficulty Director",
+    "sound": "Footstep System",
+    "world": "Surface Detection, Trigger Manager",
+    "objects": "World Interaction",
+    "save": "World Persistence",
+    "karta: prechod-scen": "Screen Transitions",
+    "karta: navrh-hry": "Tutorial System",
+    "story": "Hint System",
+    "weather": "Material Interaction",
+    "ne: malá hra nesmí nic posílat ven": "Telemetry",
+    "player": "Anti-Stuck System, Checkpoint Validation",
+    "language": "Localization, Content Management"
+   }
+  }
+ ]
+}

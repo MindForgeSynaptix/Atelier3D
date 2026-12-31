@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: šachovnice s rozehranou partií na kulatém stolku. Figury jsou dřevěné, světlé a tmavé, každý druh jde poznat podle tvaru, pár sebraných figur leží vedle. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

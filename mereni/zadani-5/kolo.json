@@ -1,0 +1,37 @@
+{
+ "zadani": "zadani-5",
+ "turns": 120,
+ "limit": 3600,
+ "nastaveni": "vlastni",
+ "etapy": {
+  "srovnani": {
+   "model": "qwen4-ista",
+   "ulohy": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ },
+ "ulohy": {
+  "1-pekarna": {
+   "nazev": "Pekárna za svítání",
+   "popis": "Výloha s pečivem, svítí se uvnitř, čitelný nápis PEKÁRNA. Otáčej myší."
+  },
+  "2-vytah": {
+   "nazev": "Prosklený výtah",
+   "popis": "Tlačítka 1 až 4 posílají kabinu do pater, dveře se otevírají. Otáčej myší."
+  },
+  "3-letadelko": {
+   "nazev": "Papírové letadélko",
+   "popis": "Šipkami řídíš, patnáct hvězd vyhrává, R začne znovu (nejdřív do hry klikni).",
+   "hra": true
+  },
+  "4-kavarna": {
+   "nazev": "Číšník v kavárně",
+   "popis": "Rozneseš šest objednávek ke správným stolům, než dojde čas, R začne znovu.",
+   "hra": true
+  }
+ }
+}

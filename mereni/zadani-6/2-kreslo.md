@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: útulný koutek na čtení. Křeslo najdi na internetu jako hotový volný model a stáhni ho, zbytek postav sám: stojací lampu, koberec, malý stolek s hrnkem a poličku s knihami. Večer, svítí jen lampa a trochu okno. Kamerou jde otáčet myší. Na konci napiš, odkud model křesla je a s jakou licencí.

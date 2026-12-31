@@ -1,0 +1,1 @@
+Udělej 3D hru do webu: ovládám číšníka v malé kavárně. U baru si vezmu objednávku a odnesu ji ke stolu, který si ji objednal, stoly mají čísla. Špatný stůl znamená ztrátu spropitného. Za tři minuty musím roznést šest objednávek, jinak prohraju. Ukazuj čas, roznesené objednávky a spropitné, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

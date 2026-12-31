@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: s postavou pasáčka naháním na louce pět ovcí do ohrady. Ovce přede mnou utíkají. Ukazuj, kolik jich je v ohradě a kolik zbývá času. Když jsou všechny uvnitř, vyhrál jsem, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: stolní vzdušný hokej proti počítači. Svým kotoučem hýbu myší, puk se odráží od mantinelů a od kotoučů, soupeř se brání a útočí. Ukazuj skóre, kdo dá první pět gólů, vyhrál, klávesa R začne nový zápas. Vstupní soubor je index.html v pracovní složce.

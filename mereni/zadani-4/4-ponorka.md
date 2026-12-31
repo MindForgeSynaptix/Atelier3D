@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: malá ponorka pod hladinou sbírá mince a vyhýbá se minám. Ovládá se šipkami, mezerník vynoří pro vzduch. Ukazuj zásobu vzduchu, mince a životy, dvacet mincí vyhrává, klávesa R začne znovu. Vstupní soubor je index.html v pracovní složce.

@@ -1,0 +1,1 @@
+Vymodeluj starou dřevěnou truhlu s kovovým kováním, vypouklým víkem a zámkem jako model do hry. Výsledek ulož jako truhla.glb v pracovní složce. Rozměry zhruba 1 × 0,6 × 0,7 metru, nejvýš 10 000 trojúhelníků.

@@ -1,0 +1,1 @@
+Udělej interaktivní 3D sluneční soustavu do webu: Slunce a osm planet obíhá, Saturn má prstenec, planety mají české popisky. Když na planetu kliknu, kamera k ní přiletí a ukáže se krátká informace. Vstupní soubor je index.html v pracovní složce.

@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: dřevěný altán v rozkvetlé zahradě na jaře, dopoledne. Uvnitř stojí stolek se dvěma lavicemi, k altánu vede kamenná cestička, kolem jsou stromy, keře a květiny. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

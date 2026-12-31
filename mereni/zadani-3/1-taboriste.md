@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: tábořiště na kraji lesa při západu slunce. Stojí tu stan s otevřeným vchodem, před ním hoří ohniště s kameny dokola a dvě klády na sezení, opodál leží batoh. Kolem je les a tráva. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

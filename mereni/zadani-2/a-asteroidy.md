@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: malá raketa letí mezi asteroidy. Šipkami uhýbám, mezerníkem střílím, zásah asteroidu přidá body, srážka vezme jeden ze tří životů. Ukazuj skóre a životy, klávesa R začne nové kolo. Vstupní soubor je index.html v pracovní složce.

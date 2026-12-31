@@ -1,0 +1,37 @@
+{
+ "turns": 120,
+ "limit": 2400,
+ "nastaveni": "vlastni",
+ "zadani": "zadani-4b",
+ "etapy": {
+  "oprava1": {
+   "model": "qwen4-ista",
+   "ulohy": [
+    "1"
+   ]
+  },
+  "oprava2": {
+   "model": "qwen4-q4",
+   "ulohy": [
+    "2",
+    "3"
+   ],
+   "limit": 4800
+  }
+ },
+ "ulohy": {
+  "1-zastavka": {
+   "nazev": "Zastávka v dešti",
+   "popis": "Noc ve městě: přístřešek, svítící jízdní řád, lampa, mokrá silnice. Otáčej myší."
+  },
+  "2-kolotoc": {
+   "nazev": "Řetízkový kolotoč",
+   "popis": "Večer na pouti. Tlačítkem ho rozjeď a zastav, sedačky se mají odklánět. Otáčej myší."
+  },
+  "3-ponorka": {
+   "nazev": "Ponorka",
+   "popis": "Šipky pohyb, mezerník vynoření. Dvacet mincí vyhrává, R začne znovu (nejdřív do hry klikni).",
+   "hra": true
+  }
+ }
+}

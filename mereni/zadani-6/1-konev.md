@@ -1,0 +1,1 @@
+Vymodeluj v Blenderu plechovou konev na zalévání: oblé tělo, dlouhý výtok s kropítkem, držadlo nahoře i vzadu, trochu omšelý povrch. Ulož ji jako GLB. Potom udělej webovou scénu, kde konev stojí na dřevěné lavici na zahradě v ranním světle. Kamerou jde otáčet myší. Vstupní soubor je index.html ve složce projektu.

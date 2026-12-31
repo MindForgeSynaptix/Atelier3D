@@ -1,0 +1,15 @@
+{
+  "title": "Maják na útesu",
+  "light": "golden",
+  "camera": { "from": [34, 15, 44], "look": [-2, 6, 0], "fov": 38 },
+  "items": [
+    { "id": "ostrov", "part": "terrain", "seed": 7, "params": { "radius": 24, "height": 5, "cliff": 0.9 } },
+    { "id": "more", "part": "water", "at": [0, 0, 0], "params": { "waves": 0.2 } },
+    { "id": "majak", "part": "lighthouse", "on": "ostrov", "at": [-9, 0], "rotate": 40, "sink": 0.3 },
+    { "id": "les", "part": "pine", "on": "ostrov", "params": { "height": 4.2 },
+      "scatter": { "count": 60, "seed": 3, "gap": 1.5, "height": [1.2, 12], "slope": 0.75, "scale": [0.6, 1.25], "avoid": [[-9, 0, 4.5]] } },
+    { "id": "balvany", "part": "rock", "on": "ostrov", "params": { "size": 1.6 },
+      "scatter": { "count": 34, "seed": 11, "gap": 1.6, "height": [-0.6, 0.9], "slope": 2, "scale": [0.4, 1.7] } },
+    { "id": "skala", "part": "rock", "on": "ostrov", "at": [9, 9], "seed": 5, "sink": 0.4, "params": { "size": 3.4, "height": 0.9 } }
+  ]
+}

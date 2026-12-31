@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: malá truhlářská dílna večer. Svítí závěsná lampa nad ponkem, na stěně visí nářadí, na ponku je rozdělaná práce, na zemi hobliny, oknem je vidět soumrak. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

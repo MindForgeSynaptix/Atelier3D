@@ -1,0 +1,1 @@
+Vytvoř 3D scénu do webu: pojízdný stánek se zmrzlinou na letní promenádě. Pruhovaná markýza, velká kola, pult se čtyřmi druhy zmrzliny, kornouty, cedule s nápisem ZMRZLINA, vedle stolek se slunečníkem. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

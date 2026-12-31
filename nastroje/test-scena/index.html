@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>Schválně rozbitá scéna</title><style>body{margin:0}</style>
+<!-- Zkouška kontroly: nahled.mjs tady musí najít všechno, co je dole vyjmenované v OCEKAVANO. -->
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+// OCEKAVANO: FLOATING DETACHED_PART METAL_WITHOUT_ENV COLORSPACE NOT_INSTANCED FLAT_LIGHT FAR_CLIP HALF_METAL NOT_LOADED
+const renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setSize(innerWidth, innerHeight); document.body.append(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 18);
+camera.position.set(8, 7, 14); camera.lookAt(0, 1, 0);
+const box = (w, h, d, mat, x, y, z, name) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); m.name = name; return m; };
+const std = (o) => new THREE.MeshStandardMaterial(o);
+scene.add(new THREE.AmbientLight('#fff', 1.5));                                                        // jen rovnoměrné světlo
+scene.add(box(14, 0.2, 14, std({ color: '#888' }), 0, -0.1, 0, 'podlaha'));
+scene.add(box(1, 1, 1, std({ color: 'gold', metalness: 1, roughness: 0.2 }), -3, 1.7, 0, 'kostka'));   // visí 1,2 m, kov bez odrazů
+scene.add(box(1, 1, 1, std({ color: 'teal', metalness: 0.5 }), 5, 0.5, -3, 'stojici'));                // stojí správně, napůl kov
+const table = new THREE.Group(); table.name = 'stul';
+table.add(box(2, 0.1, 1, std({ color: 'brown' }), 0, 1, 0, 'deska'));
+for (const [x, z] of [[-0.9, -0.4], [0.9, -0.4], [-0.9, 0.4]]) table.add(box(0.1, 0.95, 0.1, std({ color: 'brown' }), x, 0.475, z, 'noha'));
+table.add(box(0.1, 0.5, 0.1, std({ color: 'brown' }), 1.6, 0.25, 0.4, 'uletela-noha')); table.position.set(2, 0, 3); scene.add(table);
+const c = document.createElement('canvas'); c.width = c.height = 8; const t = new THREE.CanvasTexture(c);
+scene.add(box(1, 1, 1, std({ map: t }), 0, 0.5, -3, 'texturovana'));                                   // barevná textura bez sRGB
+const g = new THREE.BoxGeometry(0.2, 0.2, 0.2), m = std({ color: 'green' });
+for (let i = 0; i < 60; i++) { const k = new THREE.Mesh(g, m); k.position.set(-6 + (i % 10) * 0.4, 0.1, 4 + Math.floor(i / 10) * 0.4); k.name = 'kostička'; scene.add(k); }
+fetch('neni.glb');
+renderer.setAnimationLoop(() => renderer.render(scene, camera));
+window.__atelier = { ready: true, engine: 'three', THREE, scene, camera, renderer };
+</script>

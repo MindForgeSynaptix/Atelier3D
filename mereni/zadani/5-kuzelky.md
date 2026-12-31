@@ -1,0 +1,1 @@
+Udělej jednoduchou 3D hru do webu: kuželky. Myší zamířím, kliknutím hodím kouli po dráze, devět kuželek padá podle nárazu. Ukazuj skóre a počet hodů, klávesa R začne nové kolo. Vstupní soubor je index.html v pracovní složce.

@@ -1,0 +1,50 @@
+{
+ "zadani": "zadani-2",
+ "turns": 120,
+ "limit": 2400,
+ "ulohy": {
+  "1-mlyn": {
+   "nazev": "Větrný mlýn",
+   "popis": "Starý dřevěný mlýn na kopci, jaro, brzy ráno, lopatky se točí, cesta a kvetoucí louka. Otáčej myší."
+  },
+  "2-radio": {
+   "nazev": "Staré rádio",
+   "popis": "Rádio z padesátých let na poličce: dřevěná skříň, látka reproduktoru, svítící stupnice, knoflíky. Otáčej myší."
+  },
+  "3-akvarium": {
+   "nazev": "Akvárium",
+   "popis": "Čtyři druhy ryb plavou mezi rostlinami. Klikni na rybu: kamera se přiblíží a ukáže se název a informace."
+  },
+  "4-dilna": {
+   "nazev": "Truhlářská dílna večer",
+   "popis": "Lampa nad ponkem, nářadí na stěně, rozdělaná práce, hobliny na zemi, za oknem soumrak. Otáčej myší."
+  },
+  "5-minigolf": {
+   "nazev": "Minigolf",
+   "popis": "Miř myší, tažením urči sílu a pusť. Počet úderů, trefa do jamky ukončí kolo, R začne nové (nejdřív do hry klikni).",
+   "hra": true
+  },
+  "6-kara": {
+   "nazev": "Dřevěná kára",
+   "popis": "Stará kára do hry: dvě kola s loukotěmi, plocha z prken, dvě držadla. Otáčej myší.",
+   "glb": "kara.glb"
+  },
+  "7-molo": {
+   "nazev": "Molo za soumraku",
+   "popis": "Dřevěné molo na jezeře, uvázaná veslice, svítící lucerna, v dálce les. Otáčej myší."
+  },
+  "8-sachy": {
+   "nazev": "Rozehrané šachy",
+   "popis": "Rozehraná partie na kulatém stolku, dřevěné figury poznatelné podle tvaru. Otáčej myší."
+  },
+  "9-krb": {
+   "nazev": "Knihovna s krbem",
+   "popis": "Hořící krb, křeslo, stolek s knihou a svíčkou, plné police, za oknem sníh. Otáčej myší."
+  },
+  "a-asteroidy": {
+   "nazev": "Let mezi asteroidy",
+   "popis": "Šipkami uhýbej, mezerníkem střílej. Skóre a tři životy, R začne nové kolo (nejdřív do hry klikni).",
+   "hra": true
+  }
+ }
+}

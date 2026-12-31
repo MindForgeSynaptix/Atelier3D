@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scéna</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1b2430; }
+  canvas { display: block; }
+  #chyba { position: fixed; inset: auto 1rem 1rem; padding: .8rem 1rem; background: #5a1f1f; color: #fff; font: 15px/1.4 system-ui; border-radius: 6px; white-space: pre-wrap; }
+</style>
+<!-- Knihovna je ve složce vendor/ vedle stránky, internet není potřeba. -->
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="chyba" hidden></div>
+<script>if (location.protocol === 'file:') { const e = document.getElementById('chyba'); e.hidden = false; e.textContent = 'Scéna se musí otevřít přes místní server, ne dvojklikem na soubor.'; console.error(e.textContent); }</script>
+<script type="module">
+import { buildScene } from './src/runtime.js';
+const showError = (e) => { const el = document.getElementById('chyba'); el.hidden = false; el.textContent = String(e.message ?? e); console.error(/^[A-Z][A-Z_]{3,}: /.test(e.message) ? e.message : e); };
+try {
+  // ?scene=mesto otevře scene-mesto.json
+  const variant = (new URLSearchParams(location.search).get('scene') ?? '').replace(/[^a-z0-9-]/g, '');
+  const spec = await (await fetch(variant ? `./scene-${variant}.json` : './scene.json')).json();
+  document.title = spec.title ?? document.title;
+  await buildScene(spec, document.body);
+} catch (e) { showError(e); }
+</script>
+</body>
+</html>

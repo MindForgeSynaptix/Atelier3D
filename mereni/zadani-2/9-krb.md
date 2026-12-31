@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: domácí knihovna v zimním večeru. V krbu hoří oheň, u něj stojí křeslo a stolek s knihou a svíčkou, po stěnách jsou police plné knih, za oknem sněží. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

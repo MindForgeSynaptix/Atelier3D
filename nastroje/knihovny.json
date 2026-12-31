@@ -1,0 +1,3573 @@
+{
+ "enginy": {
+  "about": "Babylon.js, PlayCanvas, A-Frame a CesiumJS bez internetu",
+  "from": "cdn.jsdelivr.net (balíčky z npm)",
+  "to": "vendor/<jméno>",
+  "files": [
+   {
+    "name": "babylonjs",
+    "version": "9.40.0",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/babylonjs@9.40.0/babylon.js",
+    "path": "babylonjs/babylon.js",
+    "size": 9118086,
+    "sha256": "d252dd1d16e568d1194273179c227341c602e5be3536eb84e118b160d72883a0"
+   },
+   {
+    "name": "babylonjs",
+    "version": "9.40.0",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/babylonjs@9.40.0/license.md",
+    "path": "babylonjs/license.md",
+    "size": 9226,
+    "sha256": "9362ea9ea17cb221a20cbbd63f404710834cc273d2a9a7b60314fd68ab702cd6"
+   },
+   {
+    "name": "babylonjs-loaders",
+    "version": "9.40.0",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/babylonjs-loaders@9.40.0/babylonjs.loaders.min.js",
+    "path": "babylonjs-loaders/babylonjs.loaders.min.js",
+    "size": 904159,
+    "sha256": "54569c5373c3834e8d94c62a25d0390d2d513266101b7b41c07b60944ccba88c"
+   },
+   {
+    "name": "babylonjs-loaders",
+    "version": "9.40.0",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/babylonjs-loaders@9.40.0/license.md",
+    "path": "babylonjs-loaders/license.md",
+    "size": 9226,
+    "sha256": "9362ea9ea17cb221a20cbbd63f404710834cc273d2a9a7b60314fd68ab702cd6"
+   },
+   {
+    "name": "playcanvas",
+    "version": "2.25.0",
+    "license": "MIT",
+    "url": "https://cdn.jsdelivr.net/npm/playcanvas@2.25.0/build/playcanvas.min.mjs",
+    "path": "playcanvas/build/playcanvas.min.mjs",
+    "size": 2982314,
+    "sha256": "46b4dc7251e8b816486df1836b3ca3fa4938dab581cfb9d7aca5a56778aeba8c"
+   },
+   {
+    "name": "playcanvas",
+    "version": "2.25.0",
+    "license": "MIT",
+    "url": "https://cdn.jsdelivr.net/npm/playcanvas@2.25.0/LICENSE",
+    "path": "playcanvas/LICENSE",
+    "size": 1064,
+    "sha256": "42fa51ddd556be151a29f381fb97ee975825dcc454e805ea3ea9c079cca04d34"
+   },
+   {
+    "name": "aframe",
+    "version": "1.8.0",
+    "license": "MIT",
+    "url": "https://cdn.jsdelivr.net/npm/aframe@1.8.0/dist/aframe-v1.8.0.min.js",
+    "path": "aframe/dist/aframe-v1.8.0.min.js",
+    "size": 1323403,
+    "sha256": "40d5a4d63c67d8c50842bf3c36a06995cad712d0675c8e5d2eb4dbae38b7481f"
+   },
+   {
+    "name": "aframe",
+    "version": "1.8.0",
+    "license": "MIT",
+    "url": "https://cdn.jsdelivr.net/npm/aframe@1.8.0/LICENSE",
+    "path": "aframe/LICENSE",
+    "size": 1081,
+    "sha256": "b95e475bf6ac9fe406e46cb49474194e425c4eff2c480701e4d314ab886e394f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/approximateTerrainHeights.json",
+    "path": "cesium/Build/Cesium/Assets/approximateTerrainHeights.json",
+    "size": 299471,
+    "sha256": "36466e2dc84f6c173b609ffc704bc021cd9fdb33c287570bf57e4f566b58e6a6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_0.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_0.json",
+    "size": 67428,
+    "sha256": "eacde1b661c07ae81779214f2ee1c840dd24ea56cdba38735d9f63bb51d3f534"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_1.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_1.json",
+    "size": 67313,
+    "sha256": "687cb449340f43ed67ccdb59e009c76642ec4a7dda63504c537f6c8b03371632"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_2.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_2.json",
+    "size": 67802,
+    "sha256": "79e5007d0f7d284035286ff31e7959f1d8c5654261ffb5a01ec298fc7ecfdaf2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_3.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_3.json",
+    "size": 66400,
+    "sha256": "2c9ad7c9ca22e45f93354a078be51e63579cc67d960df3fb9cddd237a0fa7d05"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_4.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_4.json",
+    "size": 65900,
+    "sha256": "2019a8459a5795b4203d58cedc5ab54e0ab17c66084198106da4755ccd89321e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_5.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_5.json",
+    "size": 65378,
+    "sha256": "b5cd2ed128bb530e920633cee2f9131687dc46673116fa482a59916945ab5e5e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_6.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_6.json",
+    "size": 65596,
+    "sha256": "775adc76b9497c0abfb6a71ec77149abf1f160aeb6dd1380056391916dc9d3c6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_7.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_7.json",
+    "size": 67099,
+    "sha256": "f3e330690aad3c977a66f3bb98952bcedd3c73886502e9477df9fe27855dd0cd"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_8.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_8.json",
+    "size": 66931,
+    "sha256": "5da58dafb2a105234978e29f659dbb75ca716222cdf35dae975a9f380fa97fb6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_9.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_9.json",
+    "size": 66857,
+    "sha256": "36dc6631c6018fc9cd3df3f649b74308bb5c6a3303ac7b59067c4b4fe1e564c0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_10.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_10.json",
+    "size": 65984,
+    "sha256": "3337da09252e812c2609fe17966824d9387600b16b5faeca3b279121ce951a55"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_11.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_11.json",
+    "size": 65007,
+    "sha256": "1213a76851024f19bedb1f1177099cc867876c9477214ce25c4aca5922ae0c59"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_12.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_12.json",
+    "size": 64663,
+    "sha256": "ecea15bed860ca0dd962e427ddc929c356c8de4f5ea0599dd4a4d117c9ba5fdc"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_13.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_13.json",
+    "size": 65854,
+    "sha256": "a7f459cda58803d906bb3e63d98f250c9211c16e99a964b39cab1af20c3c54a7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_14.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_14.json",
+    "size": 65547,
+    "sha256": "051627ca694ce9a0585eea402b11a7e74b70c4a941863ee731e1537da77354b8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_15.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_15.json",
+    "size": 65709,
+    "sha256": "ef41a0fb36667716e1aac3ed84c1e92fc0b80697a11434a08dfec80c10fa3b38"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_16.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_16.json",
+    "size": 66030,
+    "sha256": "17c2ec764a2b2d4a93558009e1eb02912757999f3dedea775c961d689bec6155"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_17.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_17.json",
+    "size": 65622,
+    "sha256": "95bbcd68070cff4725867054f6da18e6d79d1e7876efd116f046f6d99b6ffec7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_18.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_18.json",
+    "size": 65310,
+    "sha256": "19ec8e50b7a8604bcd93bf20850f033e153242663107f372e3af09194f903497"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_19.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_19.json",
+    "size": 65537,
+    "sha256": "9d33b633af09f381d2aeabf1c08a80b327fea00105145310f706a7a2f3f3b395"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_20.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_20.json",
+    "size": 65328,
+    "sha256": "d4a6ee787228e9ca38799199a6d69aaaf1a2401d0bad5f9b3ff30c30a6e35685"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_21.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_21.json",
+    "size": 64843,
+    "sha256": "deab5998d0e85929227c82fd4267f179940b77ac9fe3d9da51ee222745658773"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_22.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_22.json",
+    "size": 64977,
+    "sha256": "cbc988d6f44052aae9bea4d437b74f97a9a11d1370137cf3944d7a3dfdb00c28"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_23.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_23.json",
+    "size": 66084,
+    "sha256": "fe1cbcb3177839ba821ae202184f4862a17321525556c06e3c000ab02d449645"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_24.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_24.json",
+    "size": 64894,
+    "sha256": "336a61b2b5c63a31b169f19c95dfa4607874f2a2cdca3f5f6b995a2526e8090f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_25.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_25.json",
+    "size": 64953,
+    "sha256": "7b9d89953db4bb5d4d51b287cbf01b2c1c0a4d1d2fcf3696b4682f77cb9a12c5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_26.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_26.json",
+    "size": 65311,
+    "sha256": "03c47eff883b79a9863011ba286dea815320f274049ec9f71649c9a45b52db95"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_27.json",
+    "path": "cesium/Build/Cesium/Assets/IAU2006_XYS/IAU2006_XYS_27.json",
+    "size": 27595,
+    "sha256": "d9d755dd689d6af3d117c82e5e07c2f9986e43fe966cd3520d4a8e28201d7c6e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Images/bing_maps_credit.png",
+    "path": "cesium/Build/Cesium/Assets/Images/bing_maps_credit.png",
+    "size": 18831,
+    "sha256": "e5c3467a2532a0986ca0f90189e9bdae3222d3f1580d2e8c0261fb2bc2b4417f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Images/cesium_credit.png",
+    "path": "cesium/Build/Cesium/Assets/Images/cesium_credit.png",
+    "size": 4242,
+    "sha256": "20dadec44d030ec7de6193b0ee98329a896c4dcb4ed8f7a26d4781127b6fa989"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Images/google_earth_credit.png",
+    "path": "cesium/Build/Cesium/Assets/Images/google_earth_credit.png",
+    "size": 7703,
+    "sha256": "d4c3719a707ca487d847d7c8ea8ffc590f1297f987e95d1acf88d433b92c1c3f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Images/ion-credit.png",
+    "path": "cesium/Build/Cesium/Assets/Images/ion-credit.png",
+    "size": 6028,
+    "sha256": "721870c1417e20d25e2d1b834e80c66908418e459dcf76c95bf2997dc0733289"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/LensFlare/DirtMask.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/LensFlare/DirtMask.jpg",
+    "size": 113718,
+    "sha256": "3d06a15d04154f027e0b2b110c7c9952329b385682c327cdeb71e0e3c720f3d4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/LensFlare/StarBurst.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/LensFlare/StarBurst.jpg",
+    "size": 195728,
+    "sha256": "c42ecef9345e34549fb9528e25cac8f38c9f8c43f73d812c2ccaf5909ab249a5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/airfield.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/airfield.png",
+    "size": 1188,
+    "sha256": "9607228765a05a29c5feb0ded034ee7f2aa2e9641faf512fb122fba03e443b29"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/airport.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/airport.png",
+    "size": 1554,
+    "sha256": "fbdde1b757753fbf54811a7733e78d43af43ffee204fa8169b295a3610e889fa"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/alcohol-shop.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/alcohol-shop.png",
+    "size": 1293,
+    "sha256": "920cc1449428757a73aee044d07e72a9c5e17535feb5754cfc43b4a1e6652cf6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/america-football.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/america-football.png",
+    "size": 2595,
+    "sha256": "ed7a66dc97a71fb689cb1b5c1f5d2832644152668be8d011aee23310e34bbd3b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/art-gallery.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/art-gallery.png",
+    "size": 3159,
+    "sha256": "b57e75127fe217af9fc0b9cfc67f53b3db7aa72b06b30ce443be89c0764b2b4a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/bakery.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/bakery.png",
+    "size": 2714,
+    "sha256": "7f8fa5241c76569cee88f34bd21afc54d1cdcbffe8a1633fe91df23b28a3486a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/bank.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/bank.png",
+    "size": 936,
+    "sha256": "fcb114b2229e1c2b01a21032958c49f405ef04e106b27cf91512852944b610d4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/bar.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/bar.png",
+    "size": 1435,
+    "sha256": "be2709f48516f1b4203d3f10a9a24159e7761d91fe8f2276f860259d0ea73851"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/baseball.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/baseball.png",
+    "size": 1838,
+    "sha256": "24db293dfeabe9e77c3e1cd2f5ca26b61b8919961cf3415880d017be1aa0d3b3"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/basketball.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/basketball.png",
+    "size": 1318,
+    "sha256": "96bae0a41bccd20ccd8b496376df9415364dfc008b8eb6aaddff68371b5d0e96"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/beer.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/beer.png",
+    "size": 1403,
+    "sha256": "8ad8f0c1414f5574103cb7e0d14c136292e847583ef06154c27f7765b6208474"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/bicycle.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/bicycle.png",
+    "size": 3989,
+    "sha256": "d998b6e08bbcaa658ae6679e7197349518cf4cfd610ec1f69c8643a4f007186d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/building.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/building.png",
+    "size": 1765,
+    "sha256": "d4375df9fc15b0eeb0b54680e27423a2d6d60ad17f515f99236510dbc246c6af"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/bus.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/bus.png",
+    "size": 998,
+    "sha256": "834a867a10afd8078f3ddee6d4231bf136b46c603afe31f6c089dfb55e47a9de"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cafe.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cafe.png",
+    "size": 1518,
+    "sha256": "07ff7a0dd1da1496aeff569291ae3add49ede31dd35674858bf5fcf9d21d5728"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/camera.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/camera.png",
+    "size": 1976,
+    "sha256": "c6dfe806ebed73bd168fbace390d6402a64c54bb7cdccd17ba5813d4469f90d6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/campsite.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/campsite.png",
+    "size": 2411,
+    "sha256": "e3ed13ecf426166fded98e86057423ca2333ce3c3795a0efa5f8c3b8063475cb"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/car.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/car.png",
+    "size": 1498,
+    "sha256": "189c871c1ed9a60000276fcc375b368f06d0a72b2c1de1032ba1caddbc04f8f6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cemetery.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cemetery.png",
+    "size": 967,
+    "sha256": "d066f21dea8cb8e667326b5c7399bc55c293881cc8b731acdc621b804a508d79"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cesium.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cesium.png",
+    "size": 3610,
+    "sha256": "d5857cc955c248b95c0c12f2c533629e9c83f324b89eb56aa1b12a68a1f64256"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/chemist.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/chemist.png",
+    "size": 1603,
+    "sha256": "d4852a72e3baaa9efd61293963db89a72d4d0c910aec0419e92af630a1cd6390"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cinema.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cinema.png",
+    "size": 1492,
+    "sha256": "eba78ccef08d317d931b796b5630db396a4c6647f8d4b57764357e5e24d2599b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/circle.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/circle.png",
+    "size": 1459,
+    "sha256": "05b7a313a6d4e47d7e13591f06dae1c4fc706146632fc7d9758d59f687d84ea9"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/circle-stroked.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/circle-stroked.png",
+    "size": 2126,
+    "sha256": "4a609e3399a2fad31b9e75bfdd17c4cc95e5b2f260f1d902aa1cb5b040c66523"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/city.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/city.png",
+    "size": 788,
+    "sha256": "92539b16e075cb79b26daffffbff2bafaf1f09c91d5cda5b6a9ef8cbb4327341"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/clothing-store.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/clothing-store.png",
+    "size": 2037,
+    "sha256": "34a527cd4f0d4ae5759e98921dbfe23699b4708288985f85b64ff75353b3ca97"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/college.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/college.png",
+    "size": 2502,
+    "sha256": "26a9bd248ba058414c36f7d140ff148c513b72170432b892c3ec5ce0f12bd146"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/commercial.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/commercial.png",
+    "size": 1002,
+    "sha256": "0deb24e319298a2d2890e76b44c4120c29ec89f6daf73cc2151bf28dbd960946"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cricket.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cricket.png",
+    "size": 1677,
+    "sha256": "07cc9f8540e7574d426cdd05fdab1bb71cdbe3b22c59f88ce6c9f20929d8ecaf"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/cross.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/cross.png",
+    "size": 1888,
+    "sha256": "fb878dd32c44ca83370a944d766b0e992ee5a01accb54d81b19867beef03a2d0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/dam.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/dam.png",
+    "size": 1703,
+    "sha256": "2ab3ed160681f8894b76e6640de3c103caedb65f14e4565dcf123ed413502345"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/danger.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/danger.png",
+    "size": 2429,
+    "sha256": "c268ee6d675c9db3562f44aaa7b46bca2815124f520365d3f517ccf3430e9e43"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/disability.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/disability.png",
+    "size": 3437,
+    "sha256": "b2293d6411ae95ed7113bb6b7de19b5863164a697212d9642ddddef23634da45"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/dog-park.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/dog-park.png",
+    "size": 3146,
+    "sha256": "6b3b662c50623e31e69e44b6ab80aad116a9cbe406814acc60920e7bb8b46c31"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/embassy.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/embassy.png",
+    "size": 1680,
+    "sha256": "83c902b90a4f5de175631f7b91ec2b1c3f461e0395f34507cb007572e1550137"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/emergency-telephone.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/emergency-telephone.png",
+    "size": 1533,
+    "sha256": "2b374c00679109719202b61c5f1ca4b108ba859318e4a12d27d9d65081491b5c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/entrance.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/entrance.png",
+    "size": 1307,
+    "sha256": "ee93d08539b460126b32691e71781e26585003390dbab05ff9037d2b41722edc"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/farm.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/farm.png",
+    "size": 1686,
+    "sha256": "a1ea51ae83cb6db984bda6f451de81b232cf1c193176142cb44f0664692f0772"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/fast-food.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/fast-food.png",
+    "size": 2019,
+    "sha256": "24d42a6409ff1f518c776997ef7b07ecb76c4cf446248551f22814d8bbf4e99b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/ferry.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/ferry.png",
+    "size": 2879,
+    "sha256": "97fcf2915ffe3ef62e8ee5a05672ae6dbdabd24d6aa1b4cb709302487ee06b2a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/fire-station.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/fire-station.png",
+    "size": 2228,
+    "sha256": "9e17c8f458a6e7a525eace12875c4f16acd4e6750a19271448bd0e926da860b2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/fuel.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/fuel.png",
+    "size": 1741,
+    "sha256": "9e59bcba3f758998a6a55bf15174727e779207abf5a4f324c2cf5593fbac983a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/garden.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/garden.png",
+    "size": 2057,
+    "sha256": "9c860cde4e54fbec8709b243052f37700e0d64fb9aa61f33818b0fe838b7a8ae"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/gift.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/gift.png",
+    "size": 1606,
+    "sha256": "4814551df01639c36c1333de3a99fb9b5a9d758dab186fc7132579d984ebcf96"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/golf.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/golf.png",
+    "size": 1999,
+    "sha256": "9e447b620baddad979776dc4fa4634f6cc96c0e00682282e008f2041c6f98e57"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/grocery.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/grocery.png",
+    "size": 1425,
+    "sha256": "6970b52af4509ab118d1d898a959bf631ae21e457803214fa9fab337770e8ca5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/hairdresser.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/hairdresser.png",
+    "size": 3301,
+    "sha256": "ea92df398c4ced256fa144958d3a8b7d60ece46c226dcb8832868ffb1df7f7d5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/harbor.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/harbor.png",
+    "size": 2048,
+    "sha256": "506545526fcfa6655206d840da1392b14d8a53ed63bb40ba907c1e503834fd90"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/heart.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/heart.png",
+    "size": 1745,
+    "sha256": "f648f8d38ae47696c6596c106c6ef4b3984cfbbab2a83a82b911f5be7621067f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/heliport.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/heliport.png",
+    "size": 2059,
+    "sha256": "4c5ec82bae0ef3ed3b38bd8089ce0ae64b4a9a2de6202855b22c736281f65440"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/hospital.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/hospital.png",
+    "size": 909,
+    "sha256": "0ba68595b4d670a16c953894b2c1a0c342c072a2003cec4dbe630aa10efa1568"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/ice-cream.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/ice-cream.png",
+    "size": 1602,
+    "sha256": "9ee2b16f1ae408f624d79cdbde704284579238c9daadda5938382abe1c4d543e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/industrial.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/industrial.png",
+    "size": 1092,
+    "sha256": "4bc573a1d392c228c94d8a397a830cbb7093cb969469eda44019634e3885d5a1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/land-use.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/land-use.png",
+    "size": 1773,
+    "sha256": "261d7de6098521628cc6c6bfa02a47d17931fe521cc8e47dc56bc5d83aa28443"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/laundry.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/laundry.png",
+    "size": 2407,
+    "sha256": "303c0bd8319b88b139997cabfba201eccb5afd1f7d5401eabd90c2c66ca2a43b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/library.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/library.png",
+    "size": 1355,
+    "sha256": "511b7f8d3b1a2ea2205d8466b5d5129855a12af6cf1f5baba2f4b8a4dd5e562c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/lighthouse.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/lighthouse.png",
+    "size": 1944,
+    "sha256": "dbccce865f1789f5326566145401366fa94913b6462672c5f252be803014c714"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/lodging.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/lodging.png",
+    "size": 1362,
+    "sha256": "02c1d81ef957255d27cb5fce70ef4f3bee79f4f8ec3b222f559f4375ef7ea6ac"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/logging.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/logging.png",
+    "size": 1378,
+    "sha256": "056e8893c58ba30f5a0d9905194b0e60e4f31d9c1a59b5711d53647e4749528c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/london-underground.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/london-underground.png",
+    "size": 2979,
+    "sha256": "f8a41f09994d53d27335bbc70aab29a3d042583bb6b4520afaaffd0dd3f8e2fa"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/marker.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/marker.png",
+    "size": 2448,
+    "sha256": "f8fcf45e3b3355ed9fba1050a26380927732300b54d8bb00b80fecf7bdcfc7d7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/marker-stroked.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/marker-stroked.png",
+    "size": 3414,
+    "sha256": "e21d955606f5911a981e4674ba1a491b68bdf37c7ed698be2bc210d7e86c9bc1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/minefield.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/minefield.png",
+    "size": 1907,
+    "sha256": "aa1634ca37adee2849fba655285fed160763f53b7c5163f2753609c506312d64"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/mobilephone.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/mobilephone.png",
+    "size": 1474,
+    "sha256": "07e26f366da18b3fdeb53b6f29ff5bacdab5513758bbd6217ac41ebe5fdc104e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/monument.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/monument.png",
+    "size": 1376,
+    "sha256": "707a32e0c3b943941c396b18d6caa08fb0620a0ed07d84496ffad42cdb2d57e6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/museum.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/museum.png",
+    "size": 2578,
+    "sha256": "384ccd2fe0977c7b7a51635c6a16e81f6c906a355635ccda2ff33d897c16bd93"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/music.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/music.png",
+    "size": 1371,
+    "sha256": "c6bd30e02b950aeb2f5da711011d9b0bd5dbec687adc39a2f8f27025c8fb8508"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/oil-well.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/oil-well.png",
+    "size": 3357,
+    "sha256": "f0c99b3662e9f1abe63a387c1da5cadd5336b155650d3daf678a8f18401c2fd5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/park.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/park.png",
+    "size": 2059,
+    "sha256": "b5ee53a16dd03e32630218a2453065f3f6435ec9246028fa08785eb1d52ef54a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/park2.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/park2.png",
+    "size": 2284,
+    "sha256": "7fd262afad32b6d2aabeb0839b746468671e131b234a6265b40cb284a4003c4f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/parking.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/parking.png",
+    "size": 1250,
+    "sha256": "3e62ecf1573c7b13d7be9cc28ffe9576e6e30963fb5d1df6dace01acd72dd447"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/parking-garage.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/parking-garage.png",
+    "size": 1563,
+    "sha256": "251d73325620f24a16357f542967dc0112dce10679b27db3e7f489fd05ab9ded"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/pharmacy.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/pharmacy.png",
+    "size": 2258,
+    "sha256": "d382d9b8a06ac3a089b35a8137848c74fd41bf465b5d4b1a975ecebe4a992163"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/pitch.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/pitch.png",
+    "size": 3288,
+    "sha256": "abe872e09e244eab94237c254926b866dc1685a999833d95f443ac013fc976f3"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/place-of-worship.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/place-of-worship.png",
+    "size": 1111,
+    "sha256": "03755fe12b0b412835dc807fde64973e6316df623d6a6e81ca052d750d85d344"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/playground.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/playground.png",
+    "size": 3856,
+    "sha256": "0fac0aa78869da09e39e88632af82177d98723dd38141e81ab6b09a29129a7d8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/police.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/police.png",
+    "size": 2194,
+    "sha256": "51592091904f75f4a25e37f87b326dc576bfacac9317aa6dfae2d0e0a8f117ba"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/polling-place.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/polling-place.png",
+    "size": 1772,
+    "sha256": "0c4c8a5d1bbc1cc0f137cc1a357d418a442ad0bd3074a32819e9704fcbb265be"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/post.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/post.png",
+    "size": 1273,
+    "sha256": "cff1c2c20e77dece1eecf3dfb0fe10f139309ac78a2523bc9f01b4279e98e291"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/prison.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/prison.png",
+    "size": 1371,
+    "sha256": "64636c8abe45f5cb8c3dc9ab73111683c4aa345691a5f17c327f909c774c0a0e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rail.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rail.png",
+    "size": 2073,
+    "sha256": "4965beb812449d4abc1cdb9e30a3d1a5f7c18999571794e38eb92c8ad98cb048"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rail-above.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rail-above.png",
+    "size": 2071,
+    "sha256": "1b4555bb2169307c5ee1bc8afbd9ad97cfb36121e87e6413ae6ae137fb501109"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rail-light.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rail-light.png",
+    "size": 2816,
+    "sha256": "e989ebe529a979dd7600f5a6c8039c32972bf424b70558baf134f779901f1703"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rail-metro.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rail-metro.png",
+    "size": 2249,
+    "sha256": "b89c202b5fdea739ce812932a22a3a15ab921a1aa2ceb0d801d4913f763095a5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rail-underground.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rail-underground.png",
+    "size": 1996,
+    "sha256": "2be6c183a1b8604551a8c88d6437e826680da8b5fc75237b5e7108f38f347e11"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/religious-christian.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/religious-christian.png",
+    "size": 948,
+    "sha256": "a74c5e18bacf1469c22e6ff84736a63187b0c21048799885acabd5fac25d5cc0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/religious-jewish.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/religious-jewish.png",
+    "size": 2384,
+    "sha256": "fe5d53b2f1cc5e80a2e2fb6b9163ca27748c2a031ea2df4d0c614ffd338adba1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/religious-muslim.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/religious-muslim.png",
+    "size": 3925,
+    "sha256": "5b06c277d3638ee79172fb4ff89d84f1e475a1b25434953f19cb343e2b7c9fd1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/restaurant.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/restaurant.png",
+    "size": 2499,
+    "sha256": "85031df6b2174e72ec76dc0de6f4e54ab348426c7f738b11d8b7eb22bb72722e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/roadblock.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/roadblock.png",
+    "size": 1312,
+    "sha256": "d455530701e372698538f32a4d71029897e297e6124fb68550e5f323fee40bb0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/rocket.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/rocket.png",
+    "size": 1653,
+    "sha256": "a167e92802b80e5bc5f78bea77d051007524782979a1b89eab9288d1e80ff5db"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/school.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/school.png",
+    "size": 3838,
+    "sha256": "1cc6087b652577de5e60525b5daa20c07cc126b526fd461f04381ae586a7025d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/scooter.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/scooter.png",
+    "size": 2942,
+    "sha256": "4aa704ae97edb9bc514c0fc0ebe7adf2aa3f515ba3a15c6c17c25e17c8c1b8d6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/shop.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/shop.png",
+    "size": 1544,
+    "sha256": "1742dceb33d3ecd6dc66e5f5f1e637c65da7f4d92b066a2379dcb7e7e642ffc0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/skiing.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/skiing.png",
+    "size": 3345,
+    "sha256": "576d29be1492b2973ffbaf688c7e8b8044f350c29317ad29060e3db29c3dc751"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/slaughterhouse.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/slaughterhouse.png",
+    "size": 2270,
+    "sha256": "69a20fc6dff36897cf3152a525d36752799d5805bf5f01ae5bcdeaa55abdd84c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/soccer.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/soccer.png",
+    "size": 2420,
+    "sha256": "34308b14fe61df1608ddae5a8cd42e246487f11368f91867cb80e43590bfd4a0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/square.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/square.png",
+    "size": 582,
+    "sha256": "68ba096d343037fed0dd1271ef8cc0bad600a134ec6082ff613f1a340f3c0ed8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/square-stroked.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/square-stroked.png",
+    "size": 650,
+    "sha256": "2b48882145df7a64dcfa5f94789875a3818eb5976494198a72dcfbd2ecc2984c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/star.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/star.png",
+    "size": 2703,
+    "sha256": "58e516f3e338a1784198a5d3c05a486d41b55dca4122bf5c40986a9e0528460a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/star-stroked.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/star-stroked.png",
+    "size": 3460,
+    "sha256": "41f15812c35881118eee7b8eb3487538f2617ef8523f22ca738e2901e5752469"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/suitcase.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/suitcase.png",
+    "size": 1129,
+    "sha256": "066e75d3303b4edf97086acd70e6e9aebf1165faf9c40adbf58f6585bc04552c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/swimming.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/swimming.png",
+    "size": 2106,
+    "sha256": "3e7e12dc1197399ee43900a77444e7d8cfeba04732a7547f5b13d0e99fe70b63"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/telephone.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/telephone.png",
+    "size": 1702,
+    "sha256": "3d6da688ab5735a1137207e041fb0023dbb1d6d40e328c63664c8a2c737c5391"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/tennis.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/tennis.png",
+    "size": 1658,
+    "sha256": "7138863b8e10b5e78f5f0a02cf78b5f1f8912a97da433fe2df2c60f3b18ed556"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/theatre.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/theatre.png",
+    "size": 3233,
+    "sha256": "cb45d9d94385e3d164fddceb40c00cd6f3654de4fd44df0fa9d539ce1f68fecd"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/toilets.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/toilets.png",
+    "size": 2917,
+    "sha256": "e08a3ff947299d4f110fd7fd4ff30719d433d95cd52337341915f0e06c2f2f74"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/town.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/town.png",
+    "size": 1125,
+    "sha256": "1402be94a92ac7884d0e0b0344db84f1b74170ed7012b7d95982e072b38eab59"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/town-hall.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/town-hall.png",
+    "size": 2005,
+    "sha256": "33b7f1bcd10f771f821de464367d785c20545075142bf341b250e5822124795e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/triangle.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/triangle.png",
+    "size": 2137,
+    "sha256": "6ccfb06da43d5969424510d418e75b18c9c06fbbac2c6531105ccee98d26c551"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/triangle-stroked.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/triangle-stroked.png",
+    "size": 2837,
+    "sha256": "880ea63998f0cbe79730df17e22d2b6f87941a535408b06d5ef62df4b3d6fdba"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/village.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/village.png",
+    "size": 2145,
+    "sha256": "3e73ebd0f5c2bfa83764a1fd74a4e4de855e43a38acc9b75aaf423a8a63342d2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/warehouse.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/warehouse.png",
+    "size": 1908,
+    "sha256": "90fe8a1799906e59ed8fe7e0b35ca2ec66a39a592c3a8e5c8fe8f93a06eef387"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/waste-basket.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/waste-basket.png",
+    "size": 1917,
+    "sha256": "5ef33ea09aaf66f1f429efb735cd0b2fcc7b8372305f9acdc2d27f621b8fb889"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/water.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/water.png",
+    "size": 2411,
+    "sha256": "a1b40fc3d50e119865ed8b98fccee6b0d2d1da2133731074d3df8f1f5f5b38c9"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/wetland.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/wetland.png",
+    "size": 2151,
+    "sha256": "bdbb392ad5fd31edcc9973f72e1ebc03911204d98c2e786b07bb4adae65ca7b2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/maki/zoo.png",
+    "path": "cesium/Build/Cesium/Assets/Textures/maki/zoo.png",
+    "size": 2681,
+    "sha256": "3c8d46e2412476547805180fb62d0c5fc23d7cbd65c71a6738ecb668effbcdcb"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/moonSmall.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/moonSmall.jpg",
+    "size": 18196,
+    "sha256": "380fa69424e1cd2268816e346dc56393bd1c809b8e0cb078e705ec469a5847db"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/0/0/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/0/0/0.jpg",
+    "size": 12067,
+    "sha256": "919864197d2f27a165420331d47458614a056c36dcdf306ce89ed2248bd0041d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/0/1/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/0/1/0.jpg",
+    "size": 14055,
+    "sha256": "f336509772ab57ee14e15c72579dd9fb0297c779c853d4c65db04bef78305b48"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/0/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/0/0.jpg",
+    "size": 7278,
+    "sha256": "3f40b94a0adb4efe212899374d3dd2bc7abe0491ce3a30d89f4392f498a328cf"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/0/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/0/1.jpg",
+    "size": 11399,
+    "sha256": "76393f9322c791564a9dc9529822637fdcc8b63418be502f4ef0ab9ca2708664"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/1/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/1/0.jpg",
+    "size": 10652,
+    "sha256": "cec03089c65ac612ef0655739fd1c66e068a98739aec325ba8743aca7338e6f1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/1/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/1/1.jpg",
+    "size": 13142,
+    "sha256": "b1b860b99fd3fdc1a91eb09576563efd5cc91d95f4e869fb436a35c4ff8994c6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/2/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/2/0.jpg",
+    "size": 9643,
+    "sha256": "7c59ff20319379afea17d029fca11ea497fd16a4f9da574137948b0631c71c63"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/2/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/2/1.jpg",
+    "size": 15312,
+    "sha256": "ed0209ef589d9cc34a26663f8c9ecdd63de705482692290328cfd2fff984451d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/3/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/3/0.jpg",
+    "size": 10532,
+    "sha256": "d7fa5cd581a7b1d004d6dfcf329a09cd51859dd503f864a85756a35a456a0030"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/1/3/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/1/3/1.jpg",
+    "size": 13262,
+    "sha256": "8637acf2981f7209ec449a5812c855650a7eeeca5bd8a9d328310bb2a5295b39"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/0.jpg",
+    "size": 8157,
+    "sha256": "d12e2e52ae4d2e0c23ec15de8a1e006ccae0d3142b286578670cb4a8fd3f2311"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/1.jpg",
+    "size": 9307,
+    "sha256": "87a7ea00d62fe0517680cb58953e46faf9b325b9ce8e982c5a68b7e6c6c46822"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/2.jpg",
+    "size": 7891,
+    "sha256": "eecc7078cc54ec05f96cdf472519d5f159797015afaad23c2e56bed2fb79b481"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/0/3.jpg",
+    "size": 10341,
+    "sha256": "3d4dc525adaed0c3ddf5e5047bd1b348f2df473449c50b6b8175d5d073e7d88b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/0.jpg",
+    "size": 7852,
+    "sha256": "e586e2884f6fe3a78291776b5bd4b190ffa0c9129c146ef78c7918e570e40e07"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/1.jpg",
+    "size": 6850,
+    "sha256": "bd0b39a8e734b137e8017cb02f1bae541452bea034be5bc7e2bf8a6cb8a220ae"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/2.jpg",
+    "size": 11581,
+    "sha256": "af8eb0a43423d28c7cb3a92553967205d9e3ced5738bd75f773d653fa5849c90"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/1/3.jpg",
+    "size": 15862,
+    "sha256": "48450e09b99e3283945bda85be1513a5ed28a4b1e58cd0b299c295d16c25935c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/0.jpg",
+    "size": 10657,
+    "sha256": "4615813c56a8ee304d78d3768c489a4e00a5c4542f2d937b6be7db7c12b42b28"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/1.jpg",
+    "size": 12456,
+    "sha256": "66df8171de54015866691a00fd03ad8c5c11dc75466a70d11a43b2020eb63dba"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/2.jpg",
+    "size": 12262,
+    "sha256": "669649edf6e1e0e66ee03224a792d5fb09e8aef7a7a187697a3c10f9a7904c5c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/2/3.jpg",
+    "size": 14940,
+    "sha256": "21585c5a2551120948ec5d0f04a533805b2ba63b7a5b961ad722fca25cf6299f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/0.jpg",
+    "size": 9531,
+    "sha256": "640f7fd8fd3e5923ef1b021476f13c1e6919f339b17e539b9e20fe6bc16240f7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/1.jpg",
+    "size": 10234,
+    "sha256": "e418706ca6c844a67aa71e448ef97e703d5c3a9e3791db255366dad49b4adeb9"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/2.jpg",
+    "size": 11678,
+    "sha256": "79d04283b385d193bbf5bd84d40744c8f5bc8d6f52dfab8d965b647fdb61d72f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/3/3.jpg",
+    "size": 10754,
+    "sha256": "4e693d36407dab81266071edbca5915872284532498dfa29472cc71b2810482d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/0.jpg",
+    "size": 8474,
+    "sha256": "46e6a0608fc8261bbeaad8fffa995ee3c85fddebb3b463f3e391634ea8a2a9ec"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/1.jpg",
+    "size": 12265,
+    "sha256": "0f341c2ace1b0b1803aa22c09c2ab8fde4c3a1a7cb013a963e750997deb6b1c2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/2.jpg",
+    "size": 16477,
+    "sha256": "13a22c18a223ba4d8c2689793a5dff83e4e50b3790ddcb2a32ac5a97b8e1e0c8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/4/3.jpg",
+    "size": 11888,
+    "sha256": "93c5f45d481111b4cd2d38792cfb049e5176be566b622028e0704151c0c23aaf"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/0.jpg",
+    "size": 7540,
+    "sha256": "7fbb096ff03dd162ae965a6c7e1c47e29599e7f3f1031ce59fb07ff669ca3995"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/1.jpg",
+    "size": 10274,
+    "sha256": "70b04e7e362cb4c80d8c7cce1a9401ef9c7606bb2c4b9de011dea58d79b8b4e6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/2.jpg",
+    "size": 16112,
+    "sha256": "8d03e07689c97fff91497250f1cbeb19fbe5331f38bd91b38a44bb69745bb29b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/5/3.jpg",
+    "size": 11877,
+    "sha256": "17b46ab558da6e9fa715a8ab365109bd808d897c53a9f5401da55dd6b9566a7a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/0.jpg",
+    "size": 6636,
+    "sha256": "e25e95c8a6dcb21f6668541c925ee670c42fdc0c0d409c520bf29542a2b3fc52"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/1.jpg",
+    "size": 11564,
+    "sha256": "0a57813b25a70cf86a09bb251018e488b87e795cd2dbcaee7f8a9e80e7c449bf"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/2.jpg",
+    "size": 16411,
+    "sha256": "f0e9d28b216838c7c30375bb50a7c285203d4bad20eb581c2ee0b2468da20f8a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/6/3.jpg",
+    "size": 12756,
+    "sha256": "c2a663dcf812d9a7034d48707a33a2f341d22a99aa277f69b0e06f064de26fab"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/0.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/0.jpg",
+    "size": 9032,
+    "sha256": "65c1f1b10a04387f2f64b3c4bc111803ddbf32dd2708f02eabca048e88e8edf3"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/1.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/1.jpg",
+    "size": 12957,
+    "sha256": "11ac8ae6af861b966d25ed660549d2a9ce164cb9e327a247655e949f967fbc2b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/2.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/2.jpg",
+    "size": 11362,
+    "sha256": "59ca5b5264df0421c42cc9d3e6369d91ff9f5f387fc8fd578c25b113cae52b78"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/3.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/2/7/3.jpg",
+    "size": 11859,
+    "sha256": "7064a9817de3f19fbfc66c36d575fdd10a8d976a93f655b7b1bee591b07314b7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/NaturalEarthII/tilemapresource.xml",
+    "path": "cesium/Build/Cesium/Assets/Textures/NaturalEarthII/tilemapresource.xml",
+    "size": 780,
+    "sha256": "23f2983b716914e8fb3f011c62d975e67b3ad72c17c92657cd956315d6694529"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/pin.svg",
+    "path": "cesium/Build/Cesium/Assets/Textures/pin.svg",
+    "size": 348,
+    "sha256": "0d80bf787ae3b97d010f50195605d541501c08740994fb0b403f76449c007019"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mx.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mx.jpg",
+    "size": 118775,
+    "sha256": "7eb5dfe95bebe58aaeff1a29f1e435e2e9985c7007d32397f63f1aa798062435"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_my.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_my.jpg",
+    "size": 152501,
+    "sha256": "ee944d55d7abe7799f54768f59d6a3da6b802fabd50d20d3ceb898e888b6ca7a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mz.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_mz.jpg",
+    "size": 167980,
+    "sha256": "958b3d7779bf39e93dbb3373379a696c1b1d5660535d2ff963ab3c7f86d8042e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_px.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_px.jpg",
+    "size": 122746,
+    "sha256": "075509b5c76a3db76baf219c71d1156c90bd87a201e4402e80d4fb1f16b526da"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_py.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_py.jpg",
+    "size": 152999,
+    "sha256": "62404c604baff09b6293e79d83a6c851428452a07568aca2f4b69cfd67c8a25a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_pz.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/SkyBox/tycho2t3_80_pz.jpg",
+    "size": 152537,
+    "sha256": "8a367b21469de9c3d41dec0a9b1aaf80472b5945e7f6827fb3a403707333e13b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/waterNormals.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/waterNormals.jpg",
+    "size": 294196,
+    "sha256": "9ab17625d9a2b0541c14a1b24ae8e3e192b40882cc77729c46b5de5648a991a8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Assets/Textures/waterNormalsSmall.jpg",
+    "path": "cesium/Build/Cesium/Assets/Textures/waterNormalsSmall.jpg",
+    "size": 34121,
+    "sha256": "ef35a21e3cbff36032d118ff1df951ad88c023c39562c44f5b2d46f308e98858"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Cesium.js",
+    "path": "cesium/Build/Cesium/Cesium.js",
+    "size": 6109197,
+    "sha256": "6593bc54266c8335d3409010a2274abd39906e5c61d335c4d2dad8515ae87778"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/basis_transcoder.wasm",
+    "path": "cesium/Build/Cesium/ThirdParty/basis_transcoder.wasm",
+    "size": 500839,
+    "sha256": "96849a2719b431008533806199ad4e513ef5a5f632b87e452fb1eea961d5730e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/draco_decoder.wasm",
+    "path": "cesium/Build/Cesium/ThirdParty/draco_decoder.wasm",
+    "size": 272672,
+    "sha256": "385c0b1853b7b08b1aa3c2aafbd590b876f74e0418170e3b9527672dbe66402a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/google-earth-dbroot-parser.js",
+    "path": "cesium/Build/Cesium/ThirdParty/google-earth-dbroot-parser.js",
+    "size": 218747,
+    "sha256": "cced3e7fdc467edf0722347e7913fdb9680a9e4f32d52b622c01a9970e9a0fc8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/wasm_splats_bg.wasm",
+    "path": "cesium/Build/Cesium/ThirdParty/wasm_splats_bg.wasm",
+    "size": 26522,
+    "sha256": "530cb068ddd94b7267db1e1690ebdfcd94c552b2886d79398438841c42a1a14d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/Workers/package.json",
+    "path": "cesium/Build/Cesium/ThirdParty/Workers/package.json",
+    "size": 19,
+    "sha256": "fa6944a20ca5e6fbaf98fd202eb8c7004d5b4ab786e36b9ed02ee31dbe196c9f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/Workers/zip-web-worker.js",
+    "path": "cesium/Build/Cesium/ThirdParty/Workers/zip-web-worker.js",
+    "size": 28430,
+    "sha256": "7a3d1908dd32dde8be0902f9729b45f73ebb7de5f4e367ed04f4de7596390d69"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/ThirdParty/zip-module.wasm",
+    "path": "cesium/Build/Cesium/ThirdParty/zip-module.wasm",
+    "size": 55126,
+    "sha256": "1ebaf6e62f247a005189493097f460bc9050f248755c55ecba34fd54257a6bb2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Animation/Animation.css",
+    "path": "cesium/Build/Cesium/Widgets/Animation/Animation.css",
+    "size": 2748,
+    "sha256": "ef37c1157734f55c8ebf932359f43dc233e3334d38cc722045fdf2c89aa914da"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Animation/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/Animation/lighter.css",
+    "size": 1919,
+    "sha256": "93d0422a375d1740515bc74e36b7148c0a7ea2cab2b57a4c72d33e9470c2e655"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/BaseLayerPicker/BaseLayerPicker.css",
+    "path": "cesium/Build/Cesium/Widgets/BaseLayerPicker/BaseLayerPicker.css",
+    "size": 2544,
+    "sha256": "4589a67b8423b2e2a34bbd4cdaf7c7bca63159d702679556ce948cc9cedcd94f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/BaseLayerPicker/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/BaseLayerPicker/lighter.css",
+    "size": 734,
+    "sha256": "2483870def48e6db019c97e6f82d0ec6fe60c63facbe2c161cfe2c1579ebef67"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Cesium3DTilesInspector/Cesium3DTilesInspector.css",
+    "path": "cesium/Build/Cesium/Widgets/Cesium3DTilesInspector/Cesium3DTilesInspector.css",
+    "size": 2431,
+    "sha256": "03e6368d1177e4fc0f7c7faab9c6f660867b0e5f01d2d23001b3811eef67d891"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/CesiumInspector/CesiumInspector.css",
+    "path": "cesium/Build/Cesium/Widgets/CesiumInspector/CesiumInspector.css",
+    "size": 2633,
+    "sha256": "53202d9e53ef40afe580925c62ba4e9c1a149a1bae001cb6256ed3084def1171"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/CesiumWidget/CesiumWidget.css",
+    "path": "cesium/Build/Cesium/Widgets/CesiumWidget/CesiumWidget.css",
+    "size": 2265,
+    "sha256": "d177d8ab518dda483c404ece734142a51ba2389f2114d259f207b177c0840234"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/CesiumWidget/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/CesiumWidget/lighter.css",
+    "size": 307,
+    "sha256": "e5cae7e3497064bc3cd16c11a65e259fc55bbdcbce344f76f978e6b0e0b78190"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/FullscreenButton/FullscreenButton.css",
+    "path": "cesium/Build/Cesium/Widgets/FullscreenButton/FullscreenButton.css",
+    "size": 193,
+    "sha256": "c952978d84ab0cd9077e0f6f8ebe3a31dc52231a6ceb61169b08e5c58b1253b7"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Geocoder/Geocoder.css",
+    "path": "cesium/Build/Cesium/Widgets/Geocoder/Geocoder.css",
+    "size": 1811,
+    "sha256": "9290b14bf7159dbd4e09de16ae8057682d580969063b2d1cfd683dd4e6efc5b8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Geocoder/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/Geocoder/lighter.css",
+    "size": 495,
+    "sha256": "126bdceac44eae6871200ee0a931ca95c4a4825f405907c21c0e917aa8361576"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/I3SBuildingSceneLayerExplorer/I3SBuildingSceneLayerExplorer.css",
+    "path": "cesium/Build/Cesium/Widgets/I3SBuildingSceneLayerExplorer/I3SBuildingSceneLayerExplorer.css",
+    "size": 636,
+    "sha256": "4be131ecc81a6932a7ccad93621b91f8a26f67fc5d71f9f2c96b42580014d058"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldHillshade.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldHillshade.png",
+    "size": 8624,
+    "sha256": "bd005647a69b59b30660e6e6f1a8e6cf4bf5ad0f3a1148a705aa325d8427fd97"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldImagery.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldImagery.png",
+    "size": 12290,
+    "sha256": "7abc9ebc21e94f9e4e86649d62661580193a70e3e54637e01253bee98269b7de"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldOcean.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/ArcGisMapServiceWorldOcean.png",
+    "size": 9905,
+    "sha256": "81cbcc167040b451cf2b2dd86bb2467079bae7bfe044fda69d1a751f72d0a662"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/azureAerial.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/azureAerial.png",
+    "size": 32446,
+    "sha256": "53e2e0108d57ab985fa594516df532265e1663ab31732179d6173f4fb32b4f3f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/azureRoads.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/azureRoads.png",
+    "size": 25152,
+    "sha256": "d4033f8ef9eb55728815eb33e6e69ba1dc848f259e9a9be9e6c04cf7c0be0e3a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/bingAerial.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/bingAerial.png",
+    "size": 9943,
+    "sha256": "705be480540ee78bc2c719864537d4867bd278a46283c5b293777d63139a75f3"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/bingAerialLabels.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/bingAerialLabels.png",
+    "size": 10374,
+    "sha256": "6c6bd8344cbc5eb5c2d10ae281e1ae948ce584366a36214ed2754c40d787f808"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/bingRoads.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/bingRoads.png",
+    "size": 8076,
+    "sha256": "8bca72a4659d797752494f2d772f7cb1f78db376b23907c9161a7e3660e6a4de"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/blueMarble.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/blueMarble.png",
+    "size": 7403,
+    "sha256": "3da5f427b2355c1b80befb0ce02856fa250bdb8e30721397a7953095fbd30c97"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/earthAtNight.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/earthAtNight.png",
+    "size": 5836,
+    "sha256": "9bd366dabede661b775d2be55e4bb70625362bc8fd9a296ca6988f075744c2f5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/googleContour.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/googleContour.png",
+    "size": 40737,
+    "sha256": "0a0a741ad84c0c0911f3f251bb6954e579e583e6bcc601812b5f759d0a6edb48"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/googleRoadmap.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/googleRoadmap.png",
+    "size": 32232,
+    "sha256": "3fb5cd008d06f26c8f3a0b43316b08bbfea6af3c240ad024be8b4af1fea4b20f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/googleSatellite.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/googleSatellite.png",
+    "size": 40898,
+    "sha256": "d1b9582fb3edf9d81d5a9c083d0e6c68fd48a4a28cabb3893e66f78e3378781b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/googleSatelliteLabels.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/googleSatelliteLabels.png",
+    "size": 40267,
+    "sha256": "bedac990018f0be2223eb303b43db2a55bad3556eb9d9790ae7cf9f2632789bc"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/mapboxSatellite.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/mapboxSatellite.png",
+    "size": 9242,
+    "sha256": "4eed6627af0abf1e3f466e92c3cf32f9fe81e0d2eda16fd252f64c06aa496291"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/mapboxStreets.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/mapboxStreets.png",
+    "size": 7270,
+    "sha256": "a74b31a51560751e3ccccb68ef3dfd01eafe9c6db42fb732a42d0972397fe9ad"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/mapboxTerrain.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/mapboxTerrain.png",
+    "size": 8300,
+    "sha256": "19b7b62ae23dc3c8f3548e1c594670d052d10d2048954b50f30a1f81a3c5b7a0"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/mapQuestOpenStreetMap.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/mapQuestOpenStreetMap.png",
+    "size": 11342,
+    "sha256": "b751906c7ff4122f52c0688aec4ea496de65e1788053a0d6b958e0393fc8ace3"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/naturalEarthII.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/naturalEarthII.png",
+    "size": 7491,
+    "sha256": "f31016adfcb20341ccf6a7cecd8c2351ec820bcb769ad62520e676ff883bf347"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/openStreetMap.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/openStreetMap.png",
+    "size": 2663,
+    "sha256": "403ec35912440a3f5d01b2caca318dc7cc6efbf1c73bbfe040e0fc45422c349a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/sentinel-2.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/sentinel-2.png",
+    "size": 10086,
+    "sha256": "e8270fcacc9ac6829c8f3a8978bab7697b0679c951290a1d7ffb854747c4658c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/stadiaAlidadeSmooth.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/stadiaAlidadeSmooth.png",
+    "size": 7302,
+    "sha256": "7130b53ea9712f3e6669f276fc0bf6ac75cefde9faf44365ec1bdcfaec2dd2fe"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/stadiaAlidadeSmoothDark.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/stadiaAlidadeSmoothDark.png",
+    "size": 7289,
+    "sha256": "161373153d350946dd396cb27c6cd7ea6374a89c8d4a4b80eaeb1740b7983748"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/stamenToner.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/stamenToner.png",
+    "size": 4119,
+    "sha256": "8de09648729219d7bbc611474efc7f6d6173b868e104f2d2cddbfea1298a5a94"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/ImageryProviders/stamenWatercolor.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/ImageryProviders/stamenWatercolor.png",
+    "size": 10806,
+    "sha256": "6663e5ccbe5af16f1933069ca3f3b298f469b5cd8b6a9ea914240c1a7e8f7232"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/info-loading.gif",
+    "path": "cesium/Build/Cesium/Widgets/Images/info-loading.gif",
+    "size": 723,
+    "sha256": "28239b6aa67c3491f7893dfac9d84a2e2768ac450dc7d51c23548de33a7e3c05"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/Mouse.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/Mouse.svg",
+    "size": 5623,
+    "sha256": "8633a7dadb468dcea41869b624f7b809ceb314a5f0b7e55a30a8eeb7cdf23fb9"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/MouseLeft.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/MouseLeft.svg",
+    "size": 5581,
+    "sha256": "4051709cc4059cd740617a34ebc56b2e9ce378675203cbf6281eae4f04f5ec58"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/MouseMiddle.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/MouseMiddle.svg",
+    "size": 5579,
+    "sha256": "bd7f72a62457527af6cd94eb3460dd58dd2d8105080db5619bd9a440fe1f069a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/MouseRight.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/MouseRight.svg",
+    "size": 5572,
+    "sha256": "8780853b6eea524c36fa2ae759c00d811bb0fb6274b8c7953705a8b0ea318ba4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/Touch.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/Touch.svg",
+    "size": 3446,
+    "sha256": "c574d42a0250d9f48e7b4c71185b4a1a1a4b4301ea03ddbf22f940638995f1f6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/TouchDrag.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/TouchDrag.svg",
+    "size": 6288,
+    "sha256": "8964f930f74b060a490b033005a1da10983cf6c8ee93c93caf84525126374992"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/TouchRotate.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/TouchRotate.svg",
+    "size": 5626,
+    "sha256": "5722d19812c315a334034364c1eef2e2df75a975bdbe8de96d47e258e807029d"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/TouchTilt.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/TouchTilt.svg",
+    "size": 5862,
+    "sha256": "c2fb3e9f406a08e64360d8f1b2d289c61f6200167d14e2b3b461434f1aec4069"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/NavigationHelp/TouchZoom.svg",
+    "path": "cesium/Build/Cesium/Widgets/Images/NavigationHelp/TouchZoom.svg",
+    "size": 5482,
+    "sha256": "7a05cc6f1fffb80f88ee8d47f16d51fba00f432583943ff2baa8564196e4a616"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/TerrainProviders/CesiumWorldTerrain.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/TerrainProviders/CesiumWorldTerrain.png",
+    "size": 10080,
+    "sha256": "714355373dcbede4d4ad850be207fe2ed6830c4d171a7c5158794d19351a2a72"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/TerrainProviders/Ellipsoid.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/TerrainProviders/Ellipsoid.png",
+    "size": 6173,
+    "sha256": "1bf31e09a782be7fdfe1b611e4dcb5d1e59fcf3eef59509a11627dd8e7567b54"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Images/TimelineIcons.png",
+    "path": "cesium/Build/Cesium/Widgets/Images/TimelineIcons.png",
+    "size": 781,
+    "sha256": "526c03c04d87bd2250f67b6cbcec9c045437168dca76506e50297388046d5059"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/InfoBox/InfoBox.css",
+    "path": "cesium/Build/Cesium/Widgets/InfoBox/InfoBox.css",
+    "size": 1950,
+    "sha256": "dbf1e88f02890085a1fa9357d49880c8e93e0184c4e63faf136b2f272db040e6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/InfoBox/InfoBoxDescription.css",
+    "path": "cesium/Build/Cesium/Widgets/InfoBox/InfoBoxDescription.css",
+    "size": 4675,
+    "sha256": "a392409fdd193076707b06c9a07bb9440863ca968079fe48d2ccbe1573b1b8db"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/lighter.css",
+    "size": 6142,
+    "sha256": "92e9b28deeb10aa256c7227c85bf79946a6ce1def3cbc0ffd04cb47dee506d03"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/lighterShared.css",
+    "path": "cesium/Build/Cesium/Widgets/lighterShared.css",
+    "size": 1062,
+    "sha256": "13652fc7eedf3f3a6816e8c90f2f5fa35a1c8951f387b35a5299c74371df2646"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/NavigationHelpButton/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/NavigationHelpButton/lighter.css",
+    "size": 1063,
+    "sha256": "60385a98dde35c997d0d6af3ec87463bb3dac320dd724273154a26ecfad72b82"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/NavigationHelpButton/NavigationHelpButton.css",
+    "path": "cesium/Build/Cesium/Widgets/NavigationHelpButton/NavigationHelpButton.css",
+    "size": 2074,
+    "sha256": "7d257f03a4fdc5c4b2a5c5f257b000889aa71e13b5b18327af78c278e9e82ec4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/PerformanceWatchdog/PerformanceWatchdog.css",
+    "path": "cesium/Build/Cesium/Widgets/PerformanceWatchdog/PerformanceWatchdog.css",
+    "size": 371,
+    "sha256": "31214dc54f28b507b1c7baad35ad0352e9fda9fd1b24f915811f58b82ce6da77"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/ProjectionPicker/ProjectionPicker.css",
+    "path": "cesium/Build/Cesium/Widgets/ProjectionPicker/ProjectionPicker.css",
+    "size": 1216,
+    "sha256": "760c4a01553151d57a614f5e13ff854c0df45f87fc3fe193e8f59bc91a1d010b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/SceneModePicker/SceneModePicker.css",
+    "path": "cesium/Build/Cesium/Widgets/SceneModePicker/SceneModePicker.css",
+    "size": 1794,
+    "sha256": "3dc94f4b216d9c9821f9cf7c4bee9357d6f458d4743dea328639f167ef5bb5ec"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/SelectionIndicator/SelectionIndicator.css",
+    "path": "cesium/Build/Cesium/Widgets/SelectionIndicator/SelectionIndicator.css",
+    "size": 472,
+    "sha256": "797c9e1e2970a688bdff10f544268ede6c47bc449ee7af63e7d4e3abe83190d8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/shared.css",
+    "path": "cesium/Build/Cesium/Widgets/shared.css",
+    "size": 1952,
+    "sha256": "d4d877c863037a80916101b8e983e99f69d7a6cc580e3ee7f03f16ddcf19a909"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Timeline/lighter.css",
+    "path": "cesium/Build/Cesium/Widgets/Timeline/lighter.css",
+    "size": 467,
+    "sha256": "454d14e1ad03bb6cef04b7250c159922815b1607363d965a11e9869b0ef8a3c1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Timeline/Timeline.css",
+    "path": "cesium/Build/Cesium/Widgets/Timeline/Timeline.css",
+    "size": 2910,
+    "sha256": "d2f1655e59137ddefa05e8bdf8f68160f8247cdefcba51de55440a178a01e99e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/Viewer/Viewer.css",
+    "path": "cesium/Build/Cesium/Widgets/Viewer/Viewer.css",
+    "size": 1958,
+    "sha256": "495a778aff711560c57511cf13b5a943d7cea5fa47d3e87a133952e2330af2f8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/VoxelInspector/VoxelInspector.css",
+    "path": "cesium/Build/Cesium/Widgets/VoxelInspector/VoxelInspector.css",
+    "size": 449,
+    "sha256": "58bb321e5b2ce6d134033c4aae77539c26f4b5b8078944fff180bd5e1ab122b5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/VRButton/VRButton.css",
+    "path": "cesium/Build/Cesium/Widgets/VRButton/VRButton.css",
+    "size": 169,
+    "sha256": "f220a4e72d2a49d72ac003651ac9b504b1326bfd513e2380d566eb9ed0fb0cd6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Widgets/widgets.css",
+    "path": "cesium/Build/Cesium/Widgets/widgets.css",
+    "size": 30710,
+    "sha256": "702c5adf3d16ec7f1c03cc5fb7ecb823af6c59fa192789fb2c859ac7a11f4a0c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-DXU2K4ZL.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-DXU2K4ZL.js",
+    "size": 54097,
+    "sha256": "afd55730d5dd69fb0b6a911cdf97611ae7f6ebd1efe563b156f54aa32e05a6be"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-EWYKXBW5.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-EWYKXBW5.js",
+    "size": 9682,
+    "sha256": "73941caab56331beeb240c59c35e35635dd3bcb6482a16a133950f3475f7c2b5"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-FCWOVGPB.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-FCWOVGPB.js",
+    "size": 4502,
+    "sha256": "901ed2f9679db47226aa3bba63b7495b3e9ebda3906e69ccf5297674d1e453c4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-NBFL6WKQ.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-NBFL6WKQ.js",
+    "size": 178775,
+    "sha256": "f88e192db363a9b021b155ed53089ff91ab3fa8eae33b3ba3e138943203ea223"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-NHZL336Z.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-NHZL336Z.js",
+    "size": 6034,
+    "sha256": "827eb18f623105d5720e302a13be56a93a30d55cfe783398dd112c358fff662a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-QHWUZVHL.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-QHWUZVHL.js",
+    "size": 5098,
+    "sha256": "182317d1d4d0be9a8c785af08239017336ab558fef003f27ac8d98df84803511"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-TTINHEKU.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-TTINHEKU.js",
+    "size": 26335,
+    "sha256": "9f79e899122b31cd497de0d97c53e129407de94827cedf106aab753aa7363e20"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-W276L4L4.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-W276L4L4.js",
+    "size": 7690,
+    "sha256": "fafbc238daf345be65d538f3a70bdcf214b3e70c6fccc2f1783e03e4b44f0d78"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-XPNVKSB7.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-XPNVKSB7.js",
+    "size": 488621,
+    "sha256": "061a1bada5ef594bb53c9a50874a245a7a2a832bdf8ca1629ca1026aadc1a1bd"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/chunk-YOZ22G4X.js",
+    "path": "cesium/Build/Cesium/Workers/chunk-YOZ22G4X.js",
+    "size": 1518,
+    "sha256": "6ee5844d7cd7643a654511483d4edfc6efab093d4f2ff6fc1468f5f0aca95052"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/combineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/combineGeometry.js",
+    "size": 1111,
+    "sha256": "8ffce1bd47ccabf417cbcac5da6f61fc26ac50f8301cf1f78e5b63127e2c0135"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createBoxGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createBoxGeometry.js",
+    "size": 991,
+    "sha256": "5755b9318cc57da37a6982c2c3ce309e507f2a850afcf0e2befd938bc4b9c3b1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createBoxOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createBoxOutlineGeometry.js",
+    "size": 991,
+    "sha256": "aa9402c4afcc811f9b5af178ce75e77a14863475a8b94068605d9b228f72f444"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCircleGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCircleGeometry.js",
+    "size": 1137,
+    "sha256": "bf1a45c7e50d0b6cba16a516562a3ba769aa9e48e257a3fde19718144405c880"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCircleOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCircleOutlineGeometry.js",
+    "size": 1137,
+    "sha256": "b7e8c64d1590eb872dddfe8d9fa896fd8a106256db12074ebdc8d35bcc656dad"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCoplanarPolygonGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCoplanarPolygonGeometry.js",
+    "size": 991,
+    "sha256": "2727fb11793feef3ed5c4def04cfb5d517bdcbcdce12e7918e4186350f9f7510"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCoplanarPolygonOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCoplanarPolygonOutlineGeometry.js",
+    "size": 1033,
+    "sha256": "d81ce07d09185052f9e2af361b9193098ff191b84be41e59161f3fadd5a86e3e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCorridorGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCorridorGeometry.js",
+    "size": 1033,
+    "sha256": "9be09d32767cb6761def0d407ed3ac4839c5f3d9a1a8edfa2f901f3beac271ed"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCorridorOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCorridorOutlineGeometry.js",
+    "size": 1034,
+    "sha256": "ca0f1722e6c7d5abcd060b9f7e6282c8521c6e0c3984caed4e66fc29d348eb6e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCylinderGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCylinderGeometry.js",
+    "size": 992,
+    "sha256": "432a6a8f21d02daf3639815f847017944ba61d4f8ba274d7d4903023396eeb42"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createCylinderOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createCylinderOutlineGeometry.js",
+    "size": 992,
+    "sha256": "b511e00b112f0a7c5823c93d52f19cb9bb64aa808770206b6608dac93f73f360"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createEllipseGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createEllipseGeometry.js",
+    "size": 1069,
+    "sha256": "fb81639b3fc87f7b35b1d5a90b04cb46365afbd605e377522047650c4b3ae3fd"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createEllipseOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createEllipseOutlineGeometry.js",
+    "size": 1069,
+    "sha256": "3f31be295ec08c36aad4bc779b64fb60f3b43f977158c8a8876243c5b76f2f1e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createEllipsoidGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createEllipsoidGeometry.js",
+    "size": 992,
+    "sha256": "662c480d9afee352b09f84d3a8de4da3849c96dab0f797a6e6c2d64c001d396f"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createEllipsoidOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createEllipsoidOutlineGeometry.js",
+    "size": 1001,
+    "sha256": "fdb3140a5007c375fc89f7884b0b3290bb833df42c2e18d3d95225fd7c2cdebc"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createFrustumGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createFrustumGeometry.js",
+    "size": 1024,
+    "sha256": "bc9bd06ba8d9b040113329e3694b580ee2040923ee962618eec78a19dff1496a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createFrustumOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createFrustumOutlineGeometry.js",
+    "size": 3155,
+    "sha256": "28848d81a0dc2b6d86896ce6718a715c9a3c2db969263670bb7d643b56aac239"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createGeometry.js",
+    "size": 5801,
+    "sha256": "71d474c9762f499a3585cc262d2ff10c5ae19af346a6d0f9effad108c9e6a4e4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createGroundPolylineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createGroundPolylineGeometry.js",
+    "size": 15925,
+    "sha256": "1697b68a4a7fc6005bbf3ddb28a9b0e8d2d8fe930eb99b3adec8f695ee928562"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPlaneGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPlaneGeometry.js",
+    "size": 992,
+    "sha256": "74f95630f6ccc74182320c7450a5be1db7082dbd6399ca8b417f6b9d399bfe3b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPlaneOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPlaneOutlineGeometry.js",
+    "size": 992,
+    "sha256": "67a799d738dc9fd9e4dc2ba4ef95cb0976e08d3d0f2496ade246b3c5b485a489"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPolygonGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPolygonGeometry.js",
+    "size": 1034,
+    "sha256": "b5a3a0ee1019871e1c5cc89056c3c28636ad36f78a2be80c331807a92d8851a1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPolygonOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPolygonOutlineGeometry.js",
+    "size": 1034,
+    "sha256": "dc9fe4d0297f5df6bbe576a39da3a4956597e95ad7b08ee77fbdfdebd2b64fc6"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPolylineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPolylineGeometry.js",
+    "size": 1034,
+    "sha256": "df2a38bb38b02c58a087167f80f8c9a5ee868d71a085808b52ff87be369cc6d4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPolylineVolumeGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPolylineVolumeGeometry.js",
+    "size": 1034,
+    "sha256": "1482c7bed8d2876ae8daadd26e57cc16981776137a23faeebc0caa910bb0c317"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createPolylineVolumeOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createPolylineVolumeOutlineGeometry.js",
+    "size": 1034,
+    "sha256": "284895f705047bbc4e97d7ecfd817bc585180ce0b5286fc7851253c2c6145da8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createRectangleGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createRectangleGeometry.js",
+    "size": 1076,
+    "sha256": "cd984a144df4fef2e53780318d3edc55efcf0b12413155201c61f5b4dc7acf95"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createRectangleOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createRectangleOutlineGeometry.js",
+    "size": 1076,
+    "sha256": "f122972295c6c6cc745b0a9d8136c5b753d369a7d3807a515b5afce747e5462e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createSimplePolylineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createSimplePolylineGeometry.js",
+    "size": 1034,
+    "sha256": "936b3145bd3bdce77da93c8611b89b3f2eb69d6214a805ae6dc85462e09ec0c8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createSphereGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createSphereGeometry.js",
+    "size": 992,
+    "sha256": "6f2217b286b14a4685fc289df180ef444204587ad409b0ad56f261fa38f5f936"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createSphereOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createSphereOutlineGeometry.js",
+    "size": 992,
+    "sha256": "45f8ebec9f814865076b1026f52b8e97f3361436da0c0aa1df060c86ba7277ff"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createTaskProcessorWorker.js",
+    "path": "cesium/Build/Cesium/Workers/createTaskProcessorWorker.js",
+    "size": 932,
+    "sha256": "7859983aded2e5e3d445379cca7ba07fa69bf9a748481b9f0a111b8205c6af27"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVectorTileClampedPolylines.js",
+    "path": "cesium/Build/Cesium/Workers/createVectorTileClampedPolylines.js",
+    "size": 5708,
+    "sha256": "7de63e015090b90c6e8f65138edf2b14819b734280873404e2b4d8657533f171"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVectorTileGeometries.js",
+    "path": "cesium/Build/Cesium/Workers/createVectorTileGeometries.js",
+    "size": 5139,
+    "sha256": "117fee97cd58b00c15760d83129a11a540ef02299bb0511fc7bb8d89f03e50e2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVectorTilePoints.js",
+    "path": "cesium/Build/Cesium/Workers/createVectorTilePoints.js",
+    "size": 1656,
+    "sha256": "f20f71756aa088cc42e78689c6c413a51582956eef55711c750248795730fc28"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVectorTilePolygons.js",
+    "path": "cesium/Build/Cesium/Workers/createVectorTilePolygons.js",
+    "size": 4841,
+    "sha256": "55ff19bfc5dad948e0bbfed192aa3d745be067b1d6368644f6bd3d9e8720dfc8"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVectorTilePolylines.js",
+    "path": "cesium/Build/Cesium/Workers/createVectorTilePolylines.js",
+    "size": 3285,
+    "sha256": "5f89017f9e6a5897ac2d2125f7ab5cc31ee22ed5864ad21332f473b43094fb71"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVerticesFromCesium3DTilesTerrain.js",
+    "path": "cesium/Build/Cesium/Workers/createVerticesFromCesium3DTilesTerrain.js",
+    "size": 1577,
+    "sha256": "f267750d8bfd728bd0a701e5f0ac6dbf0eb8ddfb5761baafdcdaf60a38097179"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVerticesFromGoogleEarthEnterpriseBuffer.js",
+    "path": "cesium/Build/Cesium/Workers/createVerticesFromGoogleEarthEnterpriseBuffer.js",
+    "size": 7311,
+    "sha256": "db30a7fec3293b60d7530f60bb0e303fdb60626f200de3aac9a9367a075de4c2"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVerticesFromHeightmap.js",
+    "path": "cesium/Build/Cesium/Workers/createVerticesFromHeightmap.js",
+    "size": 27703,
+    "sha256": "9fcbe5dca835c1eeb1e7576204548872b4008da26bc5ba1082c65497c810ecf1"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createVerticesFromQuantizedTerrainMesh.js",
+    "path": "cesium/Build/Cesium/Workers/createVerticesFromQuantizedTerrainMesh.js",
+    "size": 5388,
+    "sha256": "bc9207b888c40dd65f6559adc0d07c863205699c7c73c68563813f9ee69bba90"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createWallGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createWallGeometry.js",
+    "size": 1034,
+    "sha256": "6f2184f103ddbedd43f37a10d29ae800f9bb1f0e006416803e3bad3d2f1428a4"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/createWallOutlineGeometry.js",
+    "path": "cesium/Build/Cesium/Workers/createWallOutlineGeometry.js",
+    "size": 1034,
+    "sha256": "0ddc9750b06ee946df432fc778718d7fc2368ecb482fba9af6481267aebcc75a"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/decodeDraco.js",
+    "path": "cesium/Build/Cesium/Workers/decodeDraco.js",
+    "size": 4862,
+    "sha256": "7970f614951567db7d9a2bd196750e910591c77768f65618d162ce19d9b912aa"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/decodeGoogleEarthEnterprisePacket.js",
+    "path": "cesium/Build/Cesium/Workers/decodeGoogleEarthEnterprisePacket.js",
+    "size": 36357,
+    "sha256": "4d39ec48da562aecc361e7bc38217cd470f18dca6b4d6890f39e112e4463dc12"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/decodeI3S.js",
+    "path": "cesium/Build/Cesium/Workers/decodeI3S.js",
+    "size": 16831,
+    "sha256": "3cc4cf3e61aad880c5fd01e5277d7dc072c9911ea4f59fd7f308103c51d78aaa"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/gaussianSplatSorter.js",
+    "path": "cesium/Build/Cesium/Workers/gaussianSplatSorter.js",
+    "size": 1266,
+    "sha256": "d168de5b0a38dfe3f1a2792068a40655d166aef864ab4d0b9cca3ac51f21228b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/gaussianSplatTextureGenerator.js",
+    "path": "cesium/Build/Cesium/Workers/gaussianSplatTextureGenerator.js",
+    "size": 1304,
+    "sha256": "04c37a09eafd214b382421ab1dc90f038cd43504cf43ba4cc4d395c65ffd6d08"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/incrementallyBuildTerrainPicker.js",
+    "path": "cesium/Build/Cesium/Workers/incrementallyBuildTerrainPicker.js",
+    "size": 1892,
+    "sha256": "82b212ccd187f4fda9c6b47825cddf7da2f21405bd1e1b7e4d1909b8e79d6376"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/transcodeKTX2.js",
+    "path": "cesium/Build/Cesium/Workers/transcodeKTX2.js",
+    "size": 53431,
+    "sha256": "71377adcad42fcb2f5671a6ef511ca28e799d8424d5968160453d47401101b1e"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/transferTypedArrayTest.js",
+    "path": "cesium/Build/Cesium/Workers/transferTypedArrayTest.js",
+    "size": 979,
+    "sha256": "eb0a8a28e2d2023a5e4103e148064bc5dbc8d2b9494561151c2e3dffaace213b"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/upsampleQuantizedTerrainMesh.js",
+    "path": "cesium/Build/Cesium/Workers/upsampleQuantizedTerrainMesh.js",
+    "size": 6837,
+    "sha256": "f3e2391938c3708f6a628069a4f2ae524e8cc97e5cb9faf19cdbfc1a316cea1c"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/Build/Cesium/Workers/upsampleVerticesFromCesium3DTilesTerrain.js",
+    "path": "cesium/Build/Cesium/Workers/upsampleVerticesFromCesium3DTilesTerrain.js",
+    "size": 1737,
+    "sha256": "d833d29ddc1cb0f5031a0b544e1fbc5dafdb0af6800953d3bc1dafbb7eb2d6ba"
+   },
+   {
+    "name": "cesium",
+    "version": "1.148.1",
+    "license": "Apache-2.0",
+    "url": "https://cdn.jsdelivr.net/npm/cesium@1.148.1/LICENSE.md",
+    "path": "cesium/LICENSE.md",
+    "size": 55679,
+    "sha256": "721844bc0cdaa9b1a9a145dbca1f981e2de15a7e200a5d1fd9f5f1eed8e5d030"
+   }
+  ]
+ },
+ "react": {
+  "about": "React Three Fiber: knihovny, ze kterých se složí vendor/react",
+  "from": "registry.npmjs.org",
+  "to": "vendor/react",
+  "files": [
+   {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+    "size": 26394,
+    "integrity": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="
+   },
+   {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+    "size": 1410652,
+    "integrity": "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ=="
+   },
+   {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz",
+    "size": 10011,
+    "integrity": "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="
+   },
+   {
+    "name": "@react-three/fiber",
+    "version": "9.8.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz",
+    "size": 561970,
+    "integrity": "sha512-6s0ejw0bT1myQ/aLLugcil8/zBmNnnHw/AISWF1yfDLOxfX3yYaTS+0IkpJITEnm/SSMLtxje6CJDt0i5Wu1Sw=="
+   },
+   {
+    "name": "buffer",
+    "version": "6.0.3",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz",
+    "size": 23108,
+    "integrity": "sha512-FTiCpNxtwiZZHEZbcbTIcZjERVICn9yq/pDFkTl95/AxzD1naBctN7YO68riM/gLSDY7sdrMby8hofADYuuqOA=="
+   },
+   {
+    "name": "base64-js",
+    "version": "1.5.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+    "size": 4109,
+    "integrity": "sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA=="
+   },
+   {
+    "name": "ieee754",
+    "version": "1.2.1",
+    "license": "BSD-3-Clause",
+    "url": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
+    "size": 2886,
+    "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA=="
+   },
+   {
+    "name": "zustand",
+    "version": "5.1.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/zustand/-/zustand-5.1.1.tgz",
+    "size": 27239,
+    "integrity": "sha512-gFaQOZA92bF7cdh3zdiL66Xu3tXPqiSTzCmQBUYqGwwOaEUX+khKyJfY4mSauIOuZ2fJ7f02roWTGBFwa5a0cg=="
+   },
+   {
+    "name": "its-fine",
+    "version": "2.1.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz",
+    "size": 14357,
+    "integrity": "sha512-C5ZoVkeqSt0Aje0tzESO+iT/EQpNFNL39GkP7mCACtoZUFD6GcyerFCr6kp0ZtiII4W9HoYkY48Soy5xE/uHKw=="
+   },
+   {
+    "name": "suspend-react",
+    "version": "0.1.3",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz",
+    "size": 4547,
+    "integrity": "sha512-aqldKgX9aZqpoDp3e8/BZ8Dm7x1pJl+qI3ZKxDN0i/IQTWUwBx/ManmlVJ3wowqbno6c2bmiIfs+Um6LbsjJyQ=="
+   },
+   {
+    "name": "@babel/runtime",
+    "version": "7.29.20",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.20.tgz",
+    "size": 56189,
+    "integrity": "sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ=="
+   },
+   {
+    "name": "react-use-measure",
+    "version": "2.1.7",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz",
+    "size": 8391,
+    "integrity": "sha512-KrvcAo13I/60HpwGO5jpW7E9DfusKyLPLvuHlUyP5zqnmAPhNc6qTRjUQrdTADl0lpPpDVU2/Gg51UlOGHXbdg=="
+   },
+   {
+    "name": "use-sync-external-store",
+    "version": "1.7.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz",
+    "size": 4189,
+    "integrity": "sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A=="
+   },
+   {
+    "name": "@react-three/drei",
+    "version": "10.7.9",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz",
+    "size": 473422,
+    "integrity": "sha512-wP4Y6o58KFi+hT1zCfjJarRtPCT6WW/lo53WMiA/aCORuUvBzW916XsCtadnIB1KB+3IQNcDU5JeVh/gYb8MYw=="
+   },
+   {
+    "name": "maath",
+    "version": "0.10.8",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/maath/-/maath-0.10.8.tgz",
+    "size": 38594,
+    "integrity": "sha512-tRvbDF0Pgqz+9XUa4jjfgAQ8/aPKmQdWXilFu2tMy4GWj4NOsx99HlULO4IeREfbO3a0sA145DZYyvXPkybm0g=="
+   },
+   {
+    "name": "meshline",
+    "version": "3.3.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz",
+    "size": 8995,
+    "integrity": "sha512-/TQj+JdZkeSUOl5Mk2J7eLcYTLiQm2IDzmlSvYm7ov15anEcDJ92GHqqazxTSreeNgfnYu24kiEvvv0WlbCdFQ=="
+   },
+   {
+    "name": "stats-gl",
+    "version": "2.4.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz",
+    "size": 14517,
+    "integrity": "sha512-g5O9B0hm9CvnM36+v7SFl39T7hmAlv541tU81ME8YeSb3i1CIP5/QdDeSB3A0la0bKNHpxpwxOVRo2wFTYEosQ=="
+   },
+   {
+    "name": "stats.js",
+    "version": "0.17.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz",
+    "size": 3341,
+    "integrity": "sha512-hNKz8phvYLPEcRkeG1rsGmV5ChMjKDAWU7/OJJdDErPBNChQXxCo3WZurGpnWc6gZhAzEPFad1aVgyOANH1sMw=="
+   },
+   {
+    "name": "glsl-noise",
+    "version": "0.0.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz",
+    "size": 6997,
+    "integrity": "sha512-b/ZCF6amfAUb7dJM/MxRs7AetQEahYzJ8PtgfrmEdtw6uyGOr+ZSGtgjFm6mfsBkxJ4d2W7kg+Nlqzqvn3Bc0w=="
+   },
+   {
+    "name": "tunnel-rat",
+    "version": "0.1.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz",
+    "size": 8202,
+    "integrity": "sha512-lR5VHmkPhzdhrM092lI2nACsLO4QubF0/yoOhzX7c+wIpbN1GjHNzCc91QlpxBi+cnx8vVJ+Ur6vL5cEoQPFpQ=="
+   },
+   {
+    "name": "zustand",
+    "version": "4.5.7",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz",
+    "size": 52378,
+    "integrity": "sha512-CHOUy7mu3lbD6o6LJLfllpjkzhHXSBlX8B9+qPddUsIfeF5S/UZ5q0kmCsnRqT1UHFQZchNFDDzMbQsuesHWlw=="
+   },
+   {
+    "name": "three-stdlib",
+    "version": "2.36.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz",
+    "size": 4955095,
+    "integrity": "sha512-XyGQrFmNQ5O/IoKm556ftwKsBg11TIb301MB5dWNicziQBEs2g3gtOYIf7pFiLa0zI2gUwhtCjv9fmjnxKZ1Cg=="
+   },
+   {
+    "name": "fflate",
+    "version": "0.6.11",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz",
+    "size": 126878,
+    "integrity": "sha512-3JyEFWGjFn7zHmoa9+zG1BmW7X2okcmAB+0Cnu9UFbVs/jCBnl2A8o065ZlXiw145K3eBM3uLuzrYXC0RK7eDg=="
+   },
+   {
+    "name": "potpack",
+    "version": "1.0.2",
+    "license": "ISC",
+    "url": "https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz",
+    "size": 3440,
+    "integrity": "sha512-choctRBIV9EMT9WGAZHn3V7t0Z2pMQyl0EZE6pFc/6ml3ssw7Dlf/oAOvFwjm1HVsqfQN8GfeFyJ+d8tRzqueQ=="
+   },
+   {
+    "name": "utility-types",
+    "version": "3.11.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz",
+    "size": 14934,
+    "integrity": "sha512-6Z7Ma2aVEWisaL6TvBCy7P8rm2LQoPv6dJ7ecIaIixHcwfbJ0x7mWdbcwlIM5IGQxPZSFYeqRCqlOOeKoJYMkw=="
+   },
+   {
+    "name": "three-mesh-bvh",
+    "version": "0.8.3",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz",
+    "size": 278815,
+    "integrity": "sha512-4G5lBaF+g2auKX3P0yqx+MJC6oVt6sB5k+CchS6Ob0qvH0YIhuUk1eYr7ktsIpY+albCqE80/FVQGV190PmiAg=="
+   },
+   {
+    "name": "camera-controls",
+    "version": "3.1.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz",
+    "size": 71329,
+    "integrity": "sha512-xkxfpG2ECZ6Ww5/9+kf4mfg1VEYAoe9aDSY+IwF0UEs7qEzwy0aVRfs2grImIECs/PoBtWFrh7RXsQkwG922JA=="
+   },
+   {
+    "name": "troika-three-text",
+    "version": "0.52.5",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz",
+    "size": 247642,
+    "integrity": "sha512-Ry3jRhic9pzcY4JduSvRRyDmVOSqEW19gT4vtK+aCiPNVcDlmkxvGG0YbFd36RTDq1wExOupXnvNF/j1oiHHDA=="
+   },
+   {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz",
+    "size": 47353,
+    "integrity": "sha512-fX1Onk0tdVPC7obPWB5EbJ1z7NVhLq4m2xZLq2YXBkxzMXIGRpNMU88n0EPgWseKl12J7zXs7qrDxPK4sRs2fg=="
+   },
+   {
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
+    "size": 1816,
+    "integrity": "sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw=="
+   },
+   {
+    "name": "troika-three-utils",
+    "version": "0.52.5",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz",
+    "size": 38111,
+    "integrity": "sha512-WsePbcX8RtfidRfsxK1eCZCjF81ZDzAKHH/evLs0hdV2wpoCb0vArGZHdzdOJrSS3k4zfdtbKDaBh8+phkrYnw=="
+   },
+   {
+    "name": "troika-worker-utils",
+    "version": "0.52.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz",
+    "size": 16437,
+    "integrity": "sha512-W1CpvTHykaPH5brv5VHLfQo9D1OYuo0cSBEUQFFT/nBUzM8iD6Lq2/tgG/f1OelbAS1WtaTPQzE5uM49egnngw=="
+   },
+   {
+    "name": "webgl-sdf-generator",
+    "version": "1.1.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz",
+    "size": 31139,
+    "integrity": "sha512-9Z0JcMTFxeE+b2x1LJTdnaT8rT8aEp7MVxkNwoycNmJWwPdzoXzMh0BjJSh/AEFP+KPYZUli814h8bJZFIZ2jA=="
+   },
+   {
+    "name": "@use-gesture/react",
+    "version": "10.3.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz",
+    "size": 8876,
+    "integrity": "sha512-Yy19y6O2GJq8f7CHf7L0nxL8bf4PZCPaVOCgJrusOeFHY1LvHgYXnmnXg6N5iwAnbgbZCDjo60SiM6IPJi9C5g=="
+   },
+   {
+    "name": "@use-gesture/core",
+    "version": "10.3.1",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz",
+    "size": 68105,
+    "integrity": "sha512-WcINiDt8WjqBdUXye25anHiNxPc0VOrlT8F6LLkU6cycrOGUDyY/yyFmsg3k8i5OLvv25llc0QC45GhR/C8llw=="
+   },
+   {
+    "name": "@monogrid/gainmap-js",
+    "version": "3.7.5",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.5.tgz",
+    "size": 209744,
+    "integrity": "sha512-LX0QK3/vHShDDq60g2DxWq2IeGa6m2dYBOlpbDHJ7e35PKKUvxNSnUnoFezKNezGxKZ+HUEnPKapE5sx3nG93g=="
+   },
+   {
+    "name": "promise-worker-transferable",
+    "version": "1.0.4",
+    "license": "Apache-2.0",
+    "url": "https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz",
+    "size": 13434,
+    "integrity": "sha512-bN+0ehEnrXfxV2ZQvU2PetO0n4gqBD4ulq3MI1WOPLgr7/Mg9yRQkX5+0v1vagr74ZTsl7XtzlaYDo2EuCeYJw=="
+   },
+   {
+    "name": "is-promise",
+    "version": "2.2.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz",
+    "size": 1549,
+    "integrity": "sha512-+lP4/6lKUBfQjZ2pdxThZvLUAafmZb8OAxFb8XXtiQmS35INgr85hdOGoEs124ez1FCnZJt6jau/T+alh58QFQ=="
+   },
+   {
+    "name": "lie",
+    "version": "3.3.0",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/lie/-/lie-3.3.0.tgz",
+    "size": 8877,
+    "integrity": "sha512-UaiMJzeWRlEujzAuw5LokY1L5ecNQYZKfmyZ9L7wDHb/p5etKaxXhohBcrw0EYby+G/NA52vRSN4N39dxHAIwQ=="
+   },
+   {
+    "name": "immediate",
+    "version": "3.0.6",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz",
+    "size": 4905,
+    "integrity": "sha512-XXOFtyqDjNDAQxVfYxuF7g9Il/IbWmmlQg2MYKOH8ExIT1qg6xc4zyS3HaEEATgs1btfzxq15ciUiY7gjSXRGQ=="
+   }
+  ]
+ },
+ "esbuild": {
+  "about": "překladač TypeScriptu, jeden program",
+  "from": "registry.npmjs.org",
+  "to": "vendor/esbuild",
+  "files": [
+   {
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz",
+    "size": 4829680,
+    "integrity": "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="
+   }
+  ]
+ },
+ "panda": {
+  "about": "Panda3D ve vlastním prostředí Pythonu 3.13",
+  "from": "files.pythonhosted.org (PyPI)",
+  "to": "vendor/panda3d (mimo git)",
+  "files": [
+   {
+    "name": "panda3d",
+    "version": "1.10.16",
+    "license": "BSD-3-Clause",
+    "url": "https://files.pythonhosted.org/packages/df/4c/dde9aed142cbb3f704664fd7d9031ac2e286cd35142150fe627f0f8e1058/panda3d-1.10.16-cp313-cp313-win_amd64.whl",
+    "size": 67022293,
+    "sha256": "0e505261bb58d8402d0099c291f1a3459acfdd38f3e7d666e72aa2e1ea5dc46f"
+   },
+   {
+    "name": "panda3d-gltf",
+    "version": "1.3.0",
+    "license": "BSD-3-Clause",
+    "url": "https://files.pythonhosted.org/packages/24/0f/b9406c4434422822039a4daefdc479e71326131f2a0f80f88f7cfc60e9c8/panda3d_gltf-1.3.0-py3-none-any.whl",
+    "size": 27758,
+    "sha256": "2512500ee7e2fc13431dc47e9510efff2c29b9dd82714bd2c36165be2c82ef97"
+   },
+   {
+    "name": "panda3d-simplepbr",
+    "version": "0.13.1",
+    "license": "BSD-3-Clause",
+    "url": "https://files.pythonhosted.org/packages/11/5d/3744c6550dddf933785a37cdd4a9921fe13284e6d115b5a2637fe390f158/panda3d_simplepbr-0.13.1-py3-none-any.whl",
+    "size": 2457097,
+    "sha256": "cda41cb57cff035b851646956cfbdcc408bee42511dabd4f2d7bd4fbf48c57a9"
+   },
+   {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "size": 45571,
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+   }
+  ]
+ },
+ "blender": {
+  "about": "Blender 5.3.1 jen na zkoušku, přenosná verze",
+  "from": "download.blender.org",
+  "to": "složka zadaná přes --kam",
+  "files": [
+   {
+    "name": "blender",
+    "version": "5.3.1",
+    "license": "GPL-3.0-or-later",
+    "url": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.zip",
+    "size": 425321584,
+    "sha256": "7545c1e6e505297e8ba63d2cd6939daeba6c90c91946a8f6b7ef741e334b8005"
+   }
+  ]
+ }
+}

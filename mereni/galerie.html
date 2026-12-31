@@ -1,0 +1,23 @@
+<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Výběr naslepo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;display:grid;grid-template-rows:auto 1fr auto;background:#20262b;color:#eef1f2;font:16px/1.45 "Segoe UI",sans-serif}
+header{padding:14px 20px}h1{font-size:20px;margin:0 0 4px}p{margin:0;max-width:110ch;color:#c3ccd1}
+main{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 10px;min-height:0}iframe{width:100%;height:100%;border:0;background:#000}
+footer{display:flex;gap:10px;align-items:center;justify-content:center;padding:12px;flex-wrap:wrap}
+button{font:inherit;padding:9px 18px;border:1px solid #6d7b84;background:#313b42;color:inherit;border-radius:4px;cursor:pointer}button:hover{background:#40505a}button:focus-visible{outline:3px solid #f0b95a}button.on{background:#f0b95a;color:#20262b;border-color:#f0b95a}
+.sp{flex:1}
+</style>
+<header><h1 id="t"></h1><p id="z"></p></header><main id="m"></main>
+<footer><button id="p">Předchozí</button><span class="sp"></span><button data-v="L">Levá je lepší</button><button data-v="S">Jsou stejně dobré</button><button data-v="R">Pravá je lepší</button><span class="sp"></span><button id="n">Další</button></footer>
+<script>
+// strana na obrazovce (vlevo) je náhodná a nezávislá na jménu výsledku A/B
+let U=[],i=0,v={};const $=s=>document.querySelector(s),order=()=>U[i].vlevo==='A'?['A','B']:['B','A'];
+const side=(k)=>k==='S'?'stejne':order()[k==='L'?0:1];
+function show(){const u=U[i];$('#t').textContent=`${i+1} z ${U.length}: ${u.nazev}`;$('#z').textContent=u.popis?'Zadání: '+u.popis:'';
+$('#m').innerHTML=order().map((x,n)=>`<iframe title="${n?'pravá':'levá'}" src="/${u.id}/${x}/"></iframe>`).join('');mark()}
+function mark(){document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('on',v[U[i].id]===side(b.dataset.v)));$('#p').disabled=!i;$('#n').disabled=i===U.length-1;
+if(U.every(u=>v[u.id]))$('#t').textContent=`Hotovo, všech ${U.length} je vybráno. Napiš do chatu „mám vybráno“.`}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=async()=>{const c=side(b.dataset.v),u=U[i];const r=await fetch('/volba',{method:'POST',body:JSON.stringify({zadani:u.id,volba:c})});if(!r.ok)return alert('Volba se neuložila, zkus to znovu.');v[u.id]=c;mark()});
+$('#p').onclick=()=>{i--;show()};$('#n').onclick=()=>{i++;show()};
+Promise.all([fetch('/seznam.json').then(r=>r.json()),fetch('/volby.json').then(r=>r.ok?r.json():{})]).then(([list,x])=>{U=list;v=x;i=Math.max(0,U.findIndex(u=>!v[u.id]));show()});
+</script></html>

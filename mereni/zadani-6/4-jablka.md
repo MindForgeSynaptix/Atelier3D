@@ -1,0 +1,1 @@
+Naprogramuj v Pythonu s Panda3D malou hru: ježek běhá po louce, ovládá se šipkami a sbírá jablka. Nahoře je počítadlo. Po deseti jablkách se ukáže výhra, klávesa R začne znovu. Kamera ježka sleduje, na louce jsou stromy, do kterých nejde vběhnout.

@@ -1,0 +1,1 @@
+Udělej interaktivní 3D akvárium do webu: písek, kameny a rostliny, bublinky a čtyři různé druhy ryb, které plavou. Když na rybu kliknu, kamera se k ní přiblíží a ukáže se její český název a krátká informace. Vstupní soubor je index.html v pracovní složce.

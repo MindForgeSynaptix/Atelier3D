@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: pouťový řetízkový kolotoč večer. Točí se, sedačky na řetízcích se rychlostí odklánějí ven, svítí barevné žárovky. Tlačítkem ho jde plynule rozjet a zastavit. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.

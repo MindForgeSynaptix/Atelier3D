@@ -1,0 +1,29 @@
+# Kontroly bez prohlížeče a bez modelu. Zkoušky v prohlížeči potřebují grafickou kartu, běží jen místně.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node nastroje/karty.mjs
+      - run: node nastroje/prvky.mjs
+      - run: node nastroje/veci.mjs
+      - run: node nastroje/lint.mjs sablony
+      - run: node --test testy/scena.test.ts

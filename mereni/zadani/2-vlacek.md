@@ -1,0 +1,1 @@
+Udělej 3D scénu do webu: dřevěný dětský vláček s lokomotivou a třemi vagonky stojí na dřevěném stole. Má vypadat jako skutečná hračka, každý vagonek veze něco jiného. Kamerou jde otáčet myší. Vstupní soubor je index.html v pracovní složce.
