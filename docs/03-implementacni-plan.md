@@ -203,7 +203,7 @@ K tisku (karta `tisk-3d`): `check_model` s volbou `print` změří uzavřenost, 
 
 **Hotovo, když:** po instalaci z obchodu vznikne na čistém počítači scéna z jedné věty a bez Blenderu přijde srozumitelné `BLENDER_NOT_FOUND`.
 
-**Stav 31. 12. 2026: verze 0.1.0 vydaná na GitHubu.** Záznam v obchodě Golema a pravidla v něm čekají na pokyn uživatele.
+**Stav 31. 12. 2026: verze 0.1.0 vydaná na GitHubu.** V obchodě Golema je od verze 1.6.0, pravidla v něm čekají na pokyn uživatele.
 
 | Úkol | Stav |
 |---|---|
@@ -251,4 +251,4 @@ Každý pokus běžel jednou, je to známka zlepšení, ne měření.
 
 ## Co dělat jako první
 1. Závěrečná zkouška s modelem ISTA a zapnutým učením v oddělené kopii Golema.
-2. Záznam v obchodě Golema a pravidla pro nástroje, až to uživatel řekne.
+2. Pravidla pro nástroje v Golemovi, až to uživatel řekne.

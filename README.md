@@ -49,7 +49,7 @@ tlačítko přepne semafor a chodec přejde. Pátá úloha, hra v Pandě, se nep
 |---|---|
 | **Kontrola** | Spustí stránku ve skrytém prohlížeči a najde vznášející se a rozpojené díly, ploché světlo, kov bez odrazů, špatné barvy, příliš mnoho vykreslení, zastaralé API i zamrzlou stránku. |
 | **Odpovědi pro malý model** | Nejvýš tři opravy, každá s radou, jeden složený obrázek ze čtyř stran a jeden další krok. Celá zpráva zůstane v souboru. |
-| **Scény** | Terén, voda, stromy, tráva, skály, cesty, maják, město, stáda, vodopády a další: jezera a štíty se sněhem: 18 dílů, čtyři roční období, šest druhů světla. |
+| **Scény** | Terén, voda, stromy, tráva, skály, cesty, maják, město, stáda, vodopády, jezera, štíty se sněhem a další: 18 dílů, čtyři roční období, šest druhů světla. |
 | **Věci a místnosti** | Devět povrchů kreslených kódem (dřevo, kámen, cihly, látka, kov…). Nestahují se žádné textury. |
 | **Hry** | 22 hotových systémů, které se zapnou jedním voláním: hráč, kamera, nepřátelé, boj, zbraně, předměty, dveře a pasti, rozhraní, zvuk, efekty, ukládání, počasí, rozhovory a úkoly, dovednosti, vozidla, lana a látky, překlady, ladění. Kontrola vypíše, co hráč na začátku nevidí. [Přehled prvků](docs/09-herni-prvky.md) |
 | **Knihovna věcí** | Přes 1 200 druhů: rostliny, kameny, zvířata s pohybem, lidé, nábytek, nádobí, jídlo, stavby, vozidla, sci-fi a fantasy. K tomu 16 vodních a ohnivých jevů a 27 krajin od louky po sopku, ve čtyřech ročních obdobích a 20 stavech (sníh, mech, spálené, padlé). Vše se počítá z kódu: celá knihovna má na disku asi 720 kB a nic nestahuje. |
@@ -159,7 +159,8 @@ U něj dvojklik na `index.html` nestačí, stránka se skládá z více souborů
 claude mcp add atelier3d --scope user -- node "C:\Atelier3D\src\server.ts"
 ```
 
-**Golem** a ostatní programy popisuje [MCP integrace](docs/04-mcp-integrace.md#zapojení). Agentovi připojte i složku
+**Golem** 1.6.0 a novější si Atelier 3D nainstaluje sám v části *Moduly*, i s dovedností. Ruční zapojení a ostatní programy
+popisuje [MCP integrace](docs/04-mcp-integrace.md#zapojení). Při ručním zapojení agentovi připojte i složku
 [`skills`](skills/), bez dovednosti si malý model často píše všechno po svém.
 
 ## Pomáhá to?
@@ -264,7 +265,7 @@ test used a predecessor of this server, a command-line version of the same appro
 
 To install it on Windows 11, download `Atelier3D-<version>.zip` from the
 [latest release](https://github.com/MindForgeSynaptix/Atelier3D/releases/latest), extract it and run `Instalovat.cmd`.
-The documentation and answers are in Czech; the MCP tool descriptions are in English.
+GOLEM 1.6.0 or newer installs it from its module store. The documentation and answers are in Czech; the MCP tool descriptions are in English.
 
 ## Licence
 

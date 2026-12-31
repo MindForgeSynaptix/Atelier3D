@@ -263,7 +263,7 @@ Kterýkoli program, který umí MCP přes stdio, potřebuje příkaz `node` a je
 | `ATELIER_GOLEM` | složka Golema; projekty z ní jdou do `data/atelier3d` |
 
 ### V obchodě s moduly
-Návrh záznamu do `config/modules.toml`. Velikosti a otisk doplní `node nastroje/balicek.mjs`, hotový záznam uloží vedle balíčku do `dist/`.
+Záznam v `config/modules.toml` (Golem 1.6.0). Velikosti a otisk doplní `node nastroje/balicek.mjs`, hotový záznam uloží vedle balíčku do `dist/`.
 ```toml
 [atelier3d]
 name = "Atelier 3D"
@@ -293,12 +293,12 @@ license = "Apache-2.0 AND GPL-3.0-or-later"
 url = "https://nodejs.org/dist/v24.22.3/win-x64/node.exe"
 size = 93944648
 sha256 = "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6"
-path = "data/modules/tools/node.exe"
+path = "data/modules/atelier3d/node.exe"
 license = "MIT"
 
 [atelier3d.mcp]
 name = "atelier3d"
-command = "${tools}/node.exe"
+command = "${module}/../node.exe"
 args = ["${module}/src/server.ts"]
 timeout_s = 600
 
@@ -307,7 +307,7 @@ ATELIER_GOLEM = "${golem}"
 ```
 Žádný instalační krok není potřeba, knihovny i překladač pro React jsou v balíčku. Panda3D v prvním vydání není: 200 MB kvůli jednomu enginu se nevyplatí stahovat každému. Kdo má v počítači `uv`, tomu poběží i tak, ostatním to modul řekne.
 
-> Vyzkoušeno 31. 12. 2026 v oddělené kopii Golema, balíček i Node se stahovaly z místní adresy: `golem module install atelier3d` proběhl, připojilo se 14 nástrojů a dovednost, server běží na `${tools}/node.exe`. Zkouška s modelem odhalila, že obchod spouští server ze složky modulu a projekt vznikl uvnitř ní; opraveno, projekty jdou do `data/atelier3d`. Po vydání zbývá zkusit stažení z GitHubu.
+> Vyzkoušeno 31. 12. 2026 v oddělené kopii Golema, balíček i Node se stáhly z internetu za 46 sekund, připojilo se 14 nástrojů a dovednost. Node leží vedle programu ve složce modulu. Zkouška s modelem odhalila, že obchod spouští server ze složky modulu a projekt vznikl uvnitř ní; opraveno, projekty jdou do `data/atelier3d`. V obchodě je od Golema 1.6.0.
 
 ### Pravidla v Golemovi
 Nástroje MCP se bez pravidla ptají. Návrh k rozhodnutí uživatele, **soubory v `config/policy` se mění jen na jeho výslovný pokyn**:
