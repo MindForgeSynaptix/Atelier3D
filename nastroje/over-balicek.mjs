@@ -1,5 +1,5 @@
 // Zkouška balíčku jako na čistém počítači: rozbalí ZIP do dočasné složky s mezerou a češtinou, vezme jen složky Windows z PATH,
-// zavře síť a projde scénu, věc v Reactu a v Babylon.js, vývoz a hlášky bez Blenderu a bez Pandy.
+// zavře síť a projde scénu, všechny webové enginy, vývoz a hlášky bez Blenderu a bez Pandy.
 // node nastroje/over-balicek.mjs [balíček.zip] [--node <node.exe>]
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -34,7 +34,7 @@ try {
   ok('přidá strom', await c.call('update_scene', { project: 'louka', set: [{ id: 'strom', part: 'thing', on: 'zem', at: [2, 0], params: { kind: 'dub' } }] }), /./, /^UNKNOWN|^PART_ERROR/);
   ok('zkontroluje ji v prohlížeči', await c.call('check_scene', { project: 'louka' }), /^CHECK 1 \| OK/);
   ok('vyveze jeden soubor', await c.call('export_project', { project: 'louka' }), /běží/);
-  for (const engine of ['react', 'babylon']) { ok(`${engine}: založí`, await c.call('start_project', { name: engine, engine }), /založený/); ok(`${engine}: kontrola`, await c.call('check_scene', { project: engine }), /^CHECK 1 \| (OK|FIX)/, /BUILD_FAILED|BLOCKED_NETWORK|JS_ERROR/); }
+  for (const engine of ['react', 'babylon', 'playcanvas', 'aframe', 'cesium']) { ok(`${engine}: založí`, await c.call('start_project', { name: engine, engine }), /založený/); ok(`${engine}: kontrola`, await c.call('check_scene', { project: engine }), /^CHECK 1 \| (OK|FIX)/, /BUILD_FAILED|BLOCKED_NETWORK|JS_ERROR/); }
   await c.call('start_project', { name: 'Model', template: 'model' });
   ok('bez Blenderu to řekne', await c.call('run_blender', { project: 'model', script: 'blender/model.py' }), /BLENDER_NOT_FOUND/);
   ok('bez Pandy to řekne', await c.call('start_project', { name: 'Hra', engine: 'panda' }), /NO_PANDA/);

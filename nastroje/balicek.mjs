@@ -29,6 +29,10 @@ for (const n of names) {
 }
 if (bad.length) stop(bad.slice(0, 10).join('\n'));
 
+// každý soubor knihoven ze seznamu otisků musí být uvnitř a beze změny; .gitignore by jinak mohl některý potichu vynechat
+const prints = JSON.parse(await readFile(join(ROOT, 'vendor/otisky.json'), 'utf8')), byName = new Map(files.map((f) => [f.n, f.data]));
+for (const [pack, { files: list }] of Object.entries(prints)) for (const [f, print] of Object.entries(list)) { const data = byName.get(`vendor/${pack}/${f}`); if (!data) stop(`v balíčku chybí vendor/${pack}/${f}`); if (createHash('sha256').update(data).digest('hex') !== print) stop(`vendor/${pack}/${f} nesedí s otiskem`); }
+
 // ZIP s pevným časem: ze stejných souborů vyjde vždy stejný otisk
 const { version } = JSON.parse(await readFile(join(ROOT, 'package.json'), 'utf8')), TOP = 'Atelier3D', DATE = ((2026 - 1980) << 9) | (12 << 5) | 31, parts = [], index = []; let pos = 0;
 for (const { n, data } of files) {

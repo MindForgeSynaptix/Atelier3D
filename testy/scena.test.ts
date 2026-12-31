@@ -3,7 +3,7 @@ import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { mkdir, mkdtemp, readFile, readdir, rm, symlink, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, readdir, realpath, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, relative } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -237,7 +237,7 @@ test('otevření projektu: server běží, dokud ho člověk neukončí, a bez s
 
 test('server spuštěný ze složky modulu do ní projekt nezaloží a cestu řekne celou', async () => {
   // takhle ho spouští obchod v Golemovi; odebrání modulu by projekt smazalo
-  const base = await mkdtemp(join(tmpdir(), 'atelierobchod-'));
+  const base = await realpath(await mkdtemp(join(tmpdir(), 'atelierobchod-'))); // na GitHubu je dočasná složka zkrácená (RUNNER~1)
   try {
     for (const [env, want] of [[{ ATELIER_GOLEM: base }, 'data/atelier3d/louka'], [{ USERPROFILE: base, HOME: base }, 'Atelier3D/louka']] as const) {
       const k = await connect(env, ROOT);

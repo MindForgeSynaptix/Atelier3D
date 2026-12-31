@@ -17,7 +17,7 @@
 | změna receptu nebo verze knihovny | `node nastroje/over-recepty.mjs --out <složka>` | žádná chyba, snímky **prohlédnout** |
 | změna `zrcadlo.js` nebo šablon ostatních enginů | `node --test testy/enginy.test.ts` | 6 zkoušek, asi minuta; potřebuje internet |
 | změna `react.ts`, `panda.ts` nebo `libraries.ts` | `node --test testy/react.test.ts` | 6 zkoušek, půl minuty; React chce `ATELIER_ESBUILD` nebo `vendor/esbuild` |
-| vydání, změna šablon nebo `vendor/` | `node nastroje/balicek.mjs`, potom `node nastroje/over-balicek.mjs` | 10 zkoušek na rozbaleném balíčku, asi půl minuty, bez internetu |
+| vydání, změna šablon nebo `vendor/` | `node nastroje/balicek.mjs`, potom `node nastroje/over-balicek.mjs` | 17 zkoušek na rozbaleném balíčku, asi půl minuty, bez internetu |
 | změna dílu `terrain`, `water`, `biome` nebo `runtime.js` | `node --test testy/krajina.test.ts` | 4 zkoušky, asi 15 sekund: starý terén beze změny, břeh a hladina jezera, nic pod vodou |
 | změna `knihovny.mjs` | `node --test testy/knihovny.test.ts` | 3 zkoušky, hned, bez internetu |
 | změna textur nebo stahování | `node --test testy/zdroje.test.ts` | 6 zkoušek, asi 10 sekund, bez internetu |

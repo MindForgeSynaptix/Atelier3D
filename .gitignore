@@ -1,7 +1,7 @@
 node_modules/
 __pycache__/
 *.zip
-dist/
+/dist/
 
 # verze a snímky projektů, zkušební výstupy
 .atelier/
