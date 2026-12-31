@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/atelier3d.webp" alt="Logo Atelier 3D" width="220">
+<img src="assets/atelier3d.svg" alt="Logo Atelier 3D" width="220">
 
 # Atelier 3D
 

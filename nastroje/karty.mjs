@@ -40,7 +40,7 @@ for await (const file of walk(ROOT)) {
   }
   for (const m of text.matchAll(/kart[ayuě]\w* `([a-z0-9-]+)`/g)) refs.push([name, m[1]]);
   const clean = text.replace(/```[\s\S]*?```/g, '');
-  for (const [, target] of clean.matchAll(/\]\(([^)\s]+)\)/g)) {
+  for (const [, link, src] of clean.matchAll(/\]\(([^)\s]+)\)|<img[^>]*\ssrc="([^"]+)"/g)) { const target = link ?? src;
     if (/^(https?|mailto):/.test(target)) continue; links++;
     const [path, anchor] = target.split('#'), full = path ? resolve(dirname(file), decodeURIComponent(path)) : file;
     if (!(await stat(full).catch(() => null))) { problems.push(`${name}: odkaz nikam: ${target}`); continue; }
